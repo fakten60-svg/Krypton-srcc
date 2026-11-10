@@ -1,0 +1,27 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.krypton'
+version = '1.0.0-clean'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+sourceSets {
+    main {
+        java {
+            srcDirs = ['src/main/java']
+        }
+    }
+}
+
+jar {
+    archiveFileName = 'krypton-clean.jar'
+    manifest {
+        attributes('Implementation-Title': 'Krypton Client clean recovered source',
+                   'Implementation-Version': project.version)
+    }
+}

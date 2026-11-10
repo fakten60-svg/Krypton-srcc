@@ -1,0 +1,89 @@
+module,category,native_class,settings,description
+Aim Assist,Combat,dev.krypton.5m,17,Automatically aims at players for you
+Anchor Macro,Combat,dev.krypton.55,4,Automatically blows up respawn anchors for you
+Auto Crystal,Combat,dev.krypton.5a,6,Automatically crystals fast for you
+Auto Double Hand,Combat,dev.krypton.5f,5,Automatically manages totems in offhand
+Auto Hit Crystal,Combat,dev.krypton.5i,7,Automatically hit-crystals for you
+Auto Inv Totem,Combat,dev.krypton.5q,8,Automatically equips a totem in your offhand and main hand if empty
+Auto Jump Reset,Combat,dev.krypton.5j,0,Automatically jumps when taking knockback
+Auto Pot,Combat,dev.krypton.5A,3,Automatically pots for you
+Anchor Optimizer,Combat,dev.krypton.50,0,Makes exploded anchors disappear instantly client-side so you can place the next one faster
+Auto Totem,Combat,dev.krypton.5T,2,Automatically holds totem in your off hand
+Crystal Optimizer,Combat,dev.krypton.5d,0,Makes your crystals disappear faster client-side so you can place crystals faster
+Double Anchor,Combat,dev.krypton.5h,3,Automatically Places 2 anchors
+Elytra Swap,Combat,dev.krypton.5C,6,Seamlessly swap between an Elytra and a Chestplate with a configurable keybinding
+HitBox,Combat,dev.krypton.5Y,2,Expands a player's hitbox.
+Hover Totem,Combat,dev.krypton.5e,4,Equips a totem in offhand and optionally hotbar when hovering over one in inventory
+Mace Bomber,Combat,dev.krypton.5X,3,Dive bomb targets with mace using elytra
+Mace Swap,Combat,dev.krypton.5P,6,Switches to a mace when attacking.
+No Hit Delay,Combat,dev.krypton.5t,5,Doesn't let you miss your sword/axe hits
+Potion Refill,Combat,dev.krypton.5U,2,Refills your hotbar with splash potions
+Shield Breaker,Combat,dev.krypton.5x,4,Automatically breaks opponents shield
+Spear Swap,Combat,dev.krypton.5z,6,Switches to a spear when attacking.
+Static HitBoxes,Combat,dev.krypton.5E,0,Expands a Player's Hitbox
+Totem Offhand,Combat,dev.krypton.5Z,5,Switches to your totem slot and offhands a totem if you dont have one already or if HP is low
+Trigger Bot,Combat,dev.krypton.5D,10,Automatically hits players for you
+Auto Clicker,Misc,dev.krypton.5L,4,Automatically clicks for you
+Auto Eat,Misc,dev.krypton.5r,2," It detects whenever the hungerbar/health falls a certain threshold, selects food in your hotbar, and starts eating."
+Auto Firework,Misc,dev.krypton.6M,4,Switches to a firework and uses it when you press a bind.
+Auto Log,Misc,dev.krypton.6s,3,Automatically logs off when someone is near you
+Auto Loot,Misc,dev.krypton.6V,3,Automatically Loots for you
+Auto Mine,Misc,dev.krypton.67,3,Module that allows players to automatically mine
+Auto Reconnect,Misc,dev.krypton.6Q,4,Automatically reconnects when disconnected from a server
+Auto Respawn,Misc,dev.krypton.6H,1,Automatically respawns you when you die
+Auto Tool,Misc,dev.krypton.6o,2,Module that automatically switches to best tool
+Auto Tpa,Misc,dev.krypton.61,3,Module that helps you teleport streamers to you
+Auto Walk,Misc,dev.krypton.6B,1,Automatically walks in a chosen direction
+Cord Snapper,Misc,dev.krypton.6b,2,Sends base coordinates to a Discord webhook
+Elytra Glide,Misc,dev.krypton.66,0,Starts flying when attempting to use a firework
+FakePlayer,Misc,dev.krypton.6S,3,Spawns a client-side fake player you can hit and interact with
+Fast Place,Misc,dev.krypton.6c,4,Spams use action.
+Freecam,Misc,dev.krypton.63,2,Lets you move freely around the world without actually moving
+Key Pearl,Misc,dev.krypton.6u,5,Switches to an ender pearl and throws it when you press a bind
+Key Wind Charge,Misc,dev.krypton.6N,5,Uses Wind Charge when you press the assigned key.
+Name Protect,Misc,dev.krypton.6y,2,Replaces your name with given one.
+Skin Protect,Misc,dev.krypton.68,3,Changes player skins to a specified player's skin
+Sprint,Misc,dev.krypton.6F,0,Module that automatically sprints for you
+Weather Notifier,Misc,dev.krypton.6W,4,Notifies you when the weather changes
+Admin List,Donut,dev.krypton.6k,4,Shows online admins with skin heads. Uses the main HUD opacity.
+Anti Trap,Donut,dev.krypton.59,0,Module that helps you escape Polish traps
+Auto Sell,Donut,dev.krypton.5I,6,Automatically Sells Chosen Item
+Auto Spawner Sell,Donut,dev.krypton.5l,10,Automatically drops chosen items from spawner and sells them
+Fake Pay,Donut,dev.krypton.5w,6,Sends a fake pay message in chat
+Fake Stats,Donut,dev.krypton.5R,7,Fake statistics on scoreboard
+Item Dropper,Donut,dev.krypton.5O,6,Automatically drops chosen items from spawner
+Netherite Finder,Donut,dev.krypton.5J,2,Finds netherites
+Spawner Protect,Donut,dev.krypton.5G,10,Automatically mines spawners when someone is close
+Hole ESP,BaseFinding,dev.krypton.5y,5,Shows holes to check if someone has already found the base
+Light Finder,BaseFinding,dev.krypton.58,4,Renders all light sections for base finding
+Sus Chunk Finder,BaseFinding,dev.krypton.5F,22,Finds probable base locations using plant and amethyst growth
+Sus Chunk V2,BaseFinding,dev.krypton.5W,9,"Second take on finding probable base locations, with smart filtering of the noise"
+Suspicious ESP,BaseFinding,dev.krypton.5k,14,Detects suspicious entities and blocks
+Tunnel Base Finder,BaseFinding,dev.krypton.5_,13,Finds bases digging tunnel
+Seed Chunk Finder,BaseFinding,dev.krypton.5v,1,Finds suspicious chunks using configurable server seed
+Aspect Ratio,Render,dev.krypton.6_,5,Stretches the world like playing on a different resolution
+Block ESP,Render,dev.krypton.6v,4,Highlights specific blocks through walls
+Block Notifier,Render,dev.krypton.62,3,Notifies you when specific blocks are detected
+Block Outline,Render,dev.krypton.6K,10,Customizes the outline around the block you're looking at
+Crosshair,Render,dev.krypton.64,10,Replaces the vanilla crosshair with a customizable one
+Free Look,Render,dev.krypton.6p,8,Allows you to look around you without moving your head
+Fullbright,Render,dev.krypton.6g,0,Lights up your world
+HUD,Render,dev.krypton.6n,35,Customizable Display for client information
+Inventory HUD,Render,dev.krypton.6m,4,Shows inventory slots with stack counts and durability
+Jump Circles,Render,dev.krypton.65,6,Renders text ring at jump positions
+Mob ESP,Render,dev.krypton.60,3,Highlights mobs through walls
+Name Tags,Render,dev.krypton.6f,17,Displays customizable nametags above players and items
+Ore Sim,Render,dev.krypton.6i,6,Find ores using server seed
+Pearl Trajectory,Render,dev.krypton.6q,10,Predicts projectile trajectory with landing indicator
+Player ESP,Render,dev.krypton.6j,13,Renders players through walls
+RealHitBox,Render,dev.krypton.6A,0,Shows Players Actual HitBox
+Music HUD,Render,dev.krypton.6a,9,Shows current track on screen
+Storage ESP,Render,dev.krypton.6T,4,Renders storage blocks through walls
+SwingSpeed,Render,dev.krypton.6d,1,Modifies your swing animation speed (visual only)
+Target HUD,Render,dev.krypton.6h,9,Target health and equipment. Hides automatically 10 seconds after the last attack.
+Krypton+,Client,dev.krypton.5K,1,Settings for the client
+Chat Macro,Client,dev.krypton.52,2,Bind chat messages and commands to keys
+Discord Presence,Client,dev.krypton.54,1,Displays Krypton as your presence on Discord.
+,Client,dev.krypton.5p,4,
+Proxy,Client,dev.krypton.5g,5,Routes your Minecraft connection through a SOCKS proxy server.
+Radio,Client,dev.krypton.5n,2,Plays fire music straight from German radio stations

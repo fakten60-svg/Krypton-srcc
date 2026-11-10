@@ -1,0 +1,11 @@
+﻿Krypton Client 1.21.11 clean buildable package
+Created: 2026-11-09T20:58:44
+Original jar SHA-256: 8F4C7ADE70DA5E694A73E6F6C0A613C4A53397777D324510C8EF7ECF6A29F346
+Modules: 87
+Settings: 455
+Clean sources: 186
+Clean classes: 202
+GUI classes: 7
+HUD classes: 16
+Recovered mixins: 47
+Credits: inside Mxrk was here

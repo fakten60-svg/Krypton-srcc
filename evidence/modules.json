@@ -1,0 +1,647 @@
+{
+"modules": [
+{"class":"dev.krypton.5m","name":"Aim Assist","description":"Automatically aims at players for you","category":"Combat","id":2,"settings":[
+{"field":"6p","type":"4j","label":"Only Slot","description":"Only work when specific hotbar slot is selected","values":{"1":"false","7":"false","4":"-117","8":"-19","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"64","type":"4X","label":"Keybind","description":"","values":{"4":"1.0","5":"9.0","6":"1.0","8":"1.0","2":"1.0","4":"-125","8":"-19","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4j","label":"Only Item","description":"Only work when holding specific item","values":{"1":"false","7":"false","4":"-67","8":"-19","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6E","type":"4h","label":"Keybind","description":"","values":{"7":"null","4":"25","8":"-19","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9","type":"4j","label":"On Left Click","description":"Only gets triggered if holding down left click","values":{"1":"false","7":"false","4":"-78","8":"-19","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6L","type":"4e","label":"Aim At","description":"","values":{"3":"1","4":"1","4":"-21","8":"-19","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1","type":"4j","label":"Stop at Target Vert","description":"Stops vertically assisting if already aiming at the entity, helps bypass anti-cheat","values":{"1":"true","7":"true","4":"-28","8":"-19","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6","type":"4j","label":"Stop at Target Horiz","description":"Stops horizontally assisting if already aiming at the entity, helps bypass anti-cheat","values":{"1":"false","7":"false","4":"-79","8":"-19","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6I","type":"4X","label":"Keybind","description":"","values":{"4":"0.1","5":"64.0","6":"0.1","8":"32.0","2":"32.0","4":"-105","8":"-19","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0","type":"4X","label":"Keybind","description":"","values":{"4":"5.0","5":"360.0","6":"1.0","8":"180.0","2":"180.0","4":"41","8":"-19","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6S","type":"4Y","label":"Vertical Speed","description":"","values":{"3":"0.0","8":"10.0","9":"0.1","4":"2.0","2":"4.0","7":"2.0","6":"4.0","4":"-36","8":"-19","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8","type":"4Y","label":"Horizontal Speed","description":"","values":{"3":"0.0","8":"10.0","9":"0.1","4":"2.0","2":"4.0","7":"2.0","6":"4.0","4":"-127","8":"-19","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"65","type":"4j","label":"Only In FOV","description":"Only target players within your FOV","values":{"1":"false","7":"false","4":"-58","8":"-19","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4j","label":"Only If Exposed","description":"Only target players not behind blocks","values":{"1":"false","7":"false","4":"66","8":"-19","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3","type":"4j","label":"Ignore Friends","description":"Doesn't target players in your friends list","values":{"1":"true","7":"true","4":"-118","8":"-19","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"67","type":"4j","label":"Horizontal","description":"","values":{"1":"true","7":"true","4":"-25","8":"-19","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"63","type":"4j","label":"Keybind","description":"","values":{"1":"true","7":"true","4":"-57","8":"-19","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.55","name":"Anchor Macro","description":"Automatically blows up respawn anchors for you","category":"Combat","id":0,"settings":[
+{"field":"1","type":"4X","label":"Switch Delay","description":"","values":{"4":"0.0","5":"20.0","6":"1.0","8":"0.0","2":"0.0","4":"63","8":"-31","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0","type":"4X","label":"Glowstone Delay","description":"","values":{"4":"0.0","5":"20.0","6":"1.0","8":"0.0","2":"0.0","4":"-35","8":"-31","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8","type":"4X","label":"Keybind","description":"","values":{"4":"0.0","5":"20.0","6":"1.0","8":"0.0","2":"0.0","4":"22","8":"-31","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9","type":"4X","label":"Totem Slot","description":"","values":{"4":"1.0","5":"9.0","6":"1.0","8":"1.0","2":"1.0","4":"-125","8":"-31","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5a","name":"Auto Crystal","description":"Automatically crystals fast for you","category":"Combat","id":144,"settings":[
+{"field":"8","type":"4C","label":"Activate Key","description":"Key that does the crystalling","values":{"5":"false","9":"1","3":"1","1":"false","4":"-116","8":"-22","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4j","label":"Stop on Kill","description":"Won't crystal if a dead player is nearby","values":{"1":"false","7":"false","4":"-63","8":"-22","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9","type":"4j","label":"Fake Punch","description":"Will hit every entity and block if you miss a hitcrystal","values":{"1":"false","7":"false","4":"77","8":"-22","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"2","type":"4j","label":"Damage Tick","description":"Breaks crystals only when they deal damage.","values":{"1":"false","7":"false","4":"41","8":"-22","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0","type":"4X","label":"Place Delay","description":"","values":{"4":"0.0","5":"20.0","6":"1.0","8":"0.0","2":"0.0","4":"0","8":"-22","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6","type":"4X","label":"Keybind","description":"","values":{"4":"0.0","5":"20.0","6":"1.0","8":"0.0","2":"0.0","4":"-124","8":"-22","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5f","name":"Auto Double Hand","description":"Automatically manages totems in offhand","category":"Combat","id":0,"settings":[
+{"field":"6","type":"4j","label":"Check Shield","description":"Checks if you're blocking with a shield","values":{"1":"false","7":"false","4":"-13","8":"120","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0","type":"4j","label":"On Pop","description":"Switches to a totem if you pop","values":{"1":"false","7":"false","4":"115","8":"120","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"2","type":"4j","label":"On Health","description":"Switches to totem if low on health","values":{"1":"false","7":"false","4":"-40","8":"120","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4j","label":"Double Hand On Air","description":"Switches to totem when not on ground","values":{"1":"false","7":"false","4":"92","8":"120","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4X","label":"Health","description":"Health to trigger at","values":{"4":"1.0","5":"20.0","6":"1.0","8":"2.0","2":"2.0","4":"34","8":"120","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5i","name":"Auto Hit Crystal","description":"Automatically hit-crystals for you","category":"Combat","id":0,"settings":[
+{"field":"5","type":"4C","label":"Activate Key","description":"Key that does hit crystalling","values":{"5":"false","9":"1","3":"1","1":"false","4":"83","8":"20","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6S","type":"4j","label":"Check Place","description":"Checks if you can place the obsidian on that block","values":{"1":"false","7":"false","4":"-35","8":"20","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0","type":"4X","label":"Switch Delay","description":"","values":{"4":"0.0","5":"20.0","6":"1.0","8":"0.0","2":"0.0","4":"-45","8":"20","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8","type":"4X","label":"Place Delay","description":"","values":{"4":"0.0","5":"20.0","6":"1.0","8":"0.0","2":"0.0","4":"-104","8":"20","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4j","label":"Work With Totem","description":"","values":{"1":"false","7":"false","4":"-20","8":"20","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1","type":"4j","label":"Work With Crystal","description":"","values":{"1":"false","7":"false","4":"82","8":"20","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"69","type":"4j","label":"Sword Swap","description":"","values":{"1":"true","7":"true","4":"39","8":"20","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5q","name":"Auto Inv Totem","description":"Automatically equips a totem in your offhand and main hand if empty","category":"Combat","id":36,"settings":[
+{"field":"0","type":"4e","label":"Mode","description":"","values":{"3":"0","4":"0","4":"112","8":"50","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9","type":"4X","label":"Keybind","description":"","values":{"4":"0.0","5":"20.0","6":"1.0","8":"0.0","2":"0.0","4":"92","8":"50","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4j","label":"Hotbar","description":"Puts a totem in your hotbar as well, if enabled (Setting below will work if this is enabled)","values":{"1":"true","7":"true","4":"54","8":"50","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3S","type":"4X","label":"Totem Slot","description":"Your preferred totem slot","values":{"4":"1.0","5":"9.0","6":"1.0","8":"1.0","2":"1.0","4":"-86","8":"50","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1","type":"4j","label":"Auto Switch","description":"Switches to totem slot when going inside the inventory","values":{"1":"false","7":"false","4":"-99","8":"50","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4j","label":"Force Totem","description":"Puts the totem in the slot, regardless if its space is taken up by something else","values":{"1":"false","7":"false","4":"-19","8":"50","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3","type":"4j","label":"Auto Open","description":"Automatically opens and closes the inventory for you","values":{"1":"false","7":"false","4":"7","8":"50","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"2","type":"4X","label":"Stay Open For","description":"","values":{"4":"0.0","5":"20.0","6":"1.0","8":"0.0","2":"0.0","4":"-2","8":"50","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5j","name":"Auto Jump Reset","description":"Automatically jumps when taking knockback","category":"Combat","id":10,"settings":[
+]}
+,
+{"class":"dev.krypton.5A","name":"Auto Pot","description":"Automatically pots for you","category":"Combat","id":9,"settings":[
+{"field":"8","type":"4e","label":"Mode","description":"Auto throws at low health. While Holding throws only with a potion in hand.","values":{"3":"0","4":"0","4":"41","8":"9","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"2","type":"4X","label":"Health","description":"Throws a heal pot at or below this health (HP, not %)","values":{"4":"1.0","5":"20.0","6":"0.5","8":"10.0","2":"10.0","4":"-118","8":"9","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4X","label":"Pitch","description":"Throws the potion at this pitch (degrees)","values":{"4":"-90.0","5":"90.0","6":"1.0","8":"70.0","2":"70.0","4":"-21","8":"9","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.50","name":"Anchor Optimizer","description":"Makes exploded anchors disappear instantly client-side so you can place the next one faster","category":"Combat","id":0,"settings":[
+]}
+,
+{"class":"dev.krypton.5T","name":"Auto Totem","description":"Automatically holds totem in your off hand","category":"Combat","id":36,"settings":[
+{"field":"4","type":"4e","label":"Mode","description":"","values":{"3":"0","4":"0","4":"-36","8":"13","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0","type":"4X","label":"Delay","description":"","values":{"4":"0.0","5":"5.0","6":"1.0","8":"1.0","2":"1.0","4":"118","8":"13","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5d","name":"Crystal Optimizer","description":"Makes your crystals disappear faster client-side so you can place crystals faster","category":"Combat","id":0,"settings":[
+]}
+,
+{"class":"dev.krypton.5h","name":"Double Anchor","description":"Automatically Places 2 anchors","category":"Combat","id":9,"settings":[
+{"field":"5","type":"4C","label":"Activate Key","description":"Key that starts double anchoring","values":{"5":"false","9":"71","3":"71","1":"false","4":"17","8":"38","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1","type":"4X","label":"Switch Delay","description":"","values":{"4":"0.0","5":"20.0","6":"1.0","8":"0.0","2":"0.0","4":"116","8":"38","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3","type":"4X","label":"Totem Slot","description":"","values":{"4":"1.0","5":"9.0","6":"1.0","8":"1.0","2":"1.0","4":"-79","8":"38","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5C","name":"Elytra Swap","description":"Seamlessly swap between an Elytra and a Chestplate with a configurable keybinding","category":"Combat","id":0,"settings":[
+{"field":"4","type":"4C","label":"Activate Key","description":"","values":{"5":"false","9":"71","3":"71","1":"false","4":"54","8":"-25","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3","type":"4X","label":"Delay","description":"","values":{"4":"0.0","5":"20.0","6":"1.0","8":"0.0","2":"0.0","4":"34","8":"-25","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5E","type":"4j","label":"Switch Back","description":"","values":{"1":"true","7":"true","4":"107","8":"-25","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6","type":"4X","label":"Switch Delay","description":"","values":{"4":"0.0","5":"20.0","6":"1.0","8":"0.0","2":"0.0","4":"-23","8":"-25","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1","type":"4j","label":"Move to slot","description":"If elytra is not in hotbar it will move it from inventory to preferred slot","values":{"1":"true","7":"true","4":"68","8":"-25","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4X","label":"Keybind","description":"","values":{"4":"1.0","5":"9.0","6":"1.0","8":"9.0","2":"9.0","4":"-104","8":"-25","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5Y","name":"HitBox","description":"Expands a player's hitbox.","category":"Combat","id":0,"settings":[
+{"field":"7","type":"4X","label":"Expand","description":"","values":{"4":"0.0","5":"2.0","6":"0.05","8":"0.5","2":"0.5","4":"-108","8":"-105","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9","type":"4j","label":"Enable Render","description":"","values":{"1":"true","7":"true","4":"-34","8":"-105","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5e","name":"Hover Totem","description":"Equips a totem in offhand and optionally hotbar when hovering over one in inventory","category":"Combat","id":35,"settings":[
+{"field":"3","type":"4X","label":"Tick Delay","description":"Ticks to wait between operations","values":{"4":"0.0","5":"20.0","6":"1.0","8":"0.0","2":"0.0","4":"-80","8":"-111","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4j","label":"Hotbar Totem","description":"Also places a totem in your preferred hotbar slot","values":{"1":"true","7":"true","4":"-94","8":"-111","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9","type":"4X","label":"Hotbar Slot","description":"Your preferred hotbar slot for totem (1-9)","values":{"4":"1.0","5":"9.0","6":"1.0","8":"1.0","2":"1.0","4":"116","8":"-111","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4j","label":"Auto Switch To Totem","description":"Automatically switches to totem slot when inventory is opened","values":{"1":"false","7":"false","4":"-74","8":"-111","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5X","name":"Mace Bomber","description":"Dive bomb targets with mace using elytra","category":"Combat","id":250,"settings":[
+{"field":"9","type":"4e","label":"Target Priority","description":"How to prioritize targets","values":{"3":"0","4":"0","4":"84","8":"33","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6","type":"49","label":"Keybind","description":"","values":{"5":"","6":"","4":"30","8":"33","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"89","type":"4j","label":"Ignore Friends","description":"Don't target friends","values":{"1":"true","7":"true","4":"-78","8":"33","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5P","name":"Mace Swap","description":"Switches to a mace when attacking.","category":"Combat","id":0,"settings":[
+{"field":"2","type":"4j","label":"Wind Burst","description":"","values":{"1":"true","7":"true","4":"-45","8":"69","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4j","label":"Breach","description":"","values":{"1":"true","7":"true","4":"-110","8":"69","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9","type":"4j","label":"Only Sword","description":"","values":{"1":"false","7":"false","4":"-35","8":"69","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3","type":"4j","label":"Only Axe","description":"","values":{"1":"false","7":"false","4":"-16","8":"69","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0","type":"4j","label":"Switch Back","description":"","values":{"1":"true","7":"true","4":"-52","8":"69","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6","type":"4X","label":"Switch Delay","description":"","values":{"4":"0.0","5":"20.0","6":"1.0","8":"0.0","2":"0.0","4":"121","8":"69","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5t","name":"No Hit Delay","description":"Doesn't let you miss your sword/axe hits","category":"Combat","id":0,"settings":[
+{"field":"0","type":"4j","label":"Only Item","description":"","values":{"1":"true","7":"true","4":"-5","8":"-63","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4h","label":"Item","description":"","values":{"7":"null","4":"50","8":"-63","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1","type":"4j","label":"Air","description":"Whether to stop hits directed to the air","values":{"1":"true","7":"true","4":"92","8":"-63","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"2","type":"4j","label":"Blocks","description":"Whether to stop hits directed to blocks","values":{"1":"false","7":"false","4":"-65","8":"-63","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8","type":"4z","label":"Whitelist Blocks","description":"","values":{"4":"4","8":"-63","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5U","name":"Potion Refill","description":"Refills your hotbar with splash potions","category":"Combat","id":0,"settings":[
+{"field":"0","type":"4j","label":"Health Pot Only","description":"Refills health potions only","values":{"1":"true","7":"true","4":"41","8":"62","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9","type":"4Y","label":"Delay","description":"Waits a random time in this range between potion swaps (ms)","values":{"3":"0.0","8":"500.0","9":"1.0","4":"45.0","2":"50.0","7":"45.0","6":"50.0","4":"-118","8":"62","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5x","name":"Shield Breaker","description":"Automatically breaks opponents shield","category":"Combat","id":0,"settings":[
+{"field":"9","type":"4e","label":"Mode","description":"","values":{"3":"0","4":"0","4":"-78","8":"-92","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3","type":"4C","label":"Activate Key","description":"","values":{"5":"false","9":"-1","3":"-1","1":"false","4":"-19","8":"-92","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"2","type":"4j","label":"Switch Back","description":"Switches back to the slot","values":{"1":"true","7":"true","4":"-79","8":"-92","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4X","label":"Switch Delay","description":"","values":{"4":"0.0","5":"3.0","6":"1.0","8":"0.0","2":"0.0","4":"61","8":"-92","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5z","name":"Spear Swap","description":"Switches to a spear when attacking.","category":"Combat","id":0,"settings":[
+{"field":"4","type":"4j","label":"Lunge","description":"","values":{"1":"true","7":"true","4":"-76","8":"-34","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6","type":"4j","label":"Sharpness","description":"","values":{"1":"false","7":"false","4":"93","8":"-34","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1","type":"4j","label":"Only Sword","description":"","values":{"1":"false","7":"false","4":"22","8":"-34","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4j","label":"Keybind","description":"","values":{"1":"false","7":"false","4":"20","8":"-34","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8","type":"4j","label":"Switch Back","description":"","values":{"1":"true","7":"true","4":"27","8":"-34","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0","type":"4X","label":"Switch Delay","description":"","values":{"4":"0.0","5":"20.0","6":"1.0","8":"1.0","2":"1.0","4":"-74","8":"-34","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5E","name":"Static HitBoxes","description":"Expands a Player's Hitbox","category":"Combat","id":0,"settings":[
+]}
+,
+{"class":"dev.krypton.5Z","name":"Totem Offhand","description":"Switches to your totem slot and offhands a totem if you dont have one already or if HP is low","category":"Combat","id":0,"settings":[
+{"field":"1","type":"4X","label":"Switch Delay","description":"Delay before switching to totem slot","values":{"4":"0.0","5":"5.0","6":"1.0","8":"0.0","2":"0.0","4":"72","8":"22","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4X","label":"Equip Delay","description":"Delay before equipping totem to offhand","values":{"4":"1.0","5":"5.0","6":"1.0","8":"1.0","2":"1.0","4":"-18","8":"22","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0","type":"4j","label":"Switch Back","description":"Switch back to previous slot after equipping","values":{"1":"false","7":"false","4":"32","8":"22","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4j","label":"Health Check","description":"Activate based on health threshold","values":{"1":"false","7":"false","4":"-45","8":"22","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6","type":"4X","label":"Health Threshold","description":"Health threshold to activate totem equipping","values":{"4":"2.0","5":"20.0","6":"0.5","8":"1.0","2":"1.0","4":"35","8":"22","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5D","name":"Trigger Bot","description":"Automatically hits players for you","category":"Combat","id":0,"settings":[
+{"field":"3l","type":"4j","label":"On Left Click","description":"Only gets triggered if holding down left click","values":{"1":"false","7":"false","4":"-128","8":"16","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"2","type":"4Y","label":"Hit Delay","description":"","values":{"3":"0.0","8":"20.0","9":"1.0","4":"9.0","2":"11.0","7":"9.0","6":"11.0","4":"-61","8":"16","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8","type":"4j","label":"Check Shield","description":"Checks if the player is blocking your hits with a shield (Recommended with Shield Disabler)","values":{"1":"false","7":"false","4":"-24","8":"16","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4j","label":"Only Crit","description":"Only does critical hits with a sword","values":{"1":"false","7":"false","4":"-28","8":"16","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4j","label":"While Ascending","description":"Wont hit if you're ascending from a jump, only if on ground or falling","values":{"1":"false","7":"false","4":"-46","8":"16","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3N","type":"4j","label":"All Entities","description":"Will attack all entities","values":{"1":"false","7":"false","4":"94","8":"16","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6","type":"4j","label":"Ignore Friends","description":"Doesn't target players in your friends list","values":{"1":"true","7":"true","4":"41","8":"16","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1","type":"4j","label":"Same Player","description":"Hits the player that was recently attacked, good for FFA","values":{"1":"false","7":"false","4":"61","8":"16","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0","type":"4j","label":"Only Item","description":"Only trigger when holding a specific item","values":{"1":"false","7":"false","4":"51","8":"16","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3","type":"4h","label":"Item","description":"","values":{"7":"null","4":"-85","8":"16","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5L","name":"Auto Clicker","description":"Automatically clicks for you","category":"Misc","id":0,"settings":[
+{"field":"3","type":"4j","label":"On Click","description":"Only clicks when mouse button is held","values":{"1":"true","7":"true","4":"24","8":"-114","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4X","label":"Delay","description":"Delay between clicks in milliseconds","values":{"4":"0.0","5":"1000.0","6":"1.0","8":"0.0","2":"0.0","4":"39","8":"-114","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8","type":"4X","label":"Chance","description":"Chance of clicking (percentage)","values":{"4":"0.0","5":"100.0","6":"1.0","8":"100.0","2":"100.0","4":"75","8":"-114","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4e","label":"Actions","description":"Which mouse buttons to auto-click","values":{"3":"0","4":"0","4":"10","8":"-114","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5r","name":"Auto Eat","description":" It detects whenever the hungerbar/health falls a certain threshold, selects food in your hotbar, and starts eating.","category":"Misc","id":0,"settings":[
+{"field":"9","type":"4X","label":"Health Threshold","description":"","values":{"4":"0.0","5":"19.0","6":"1.0","8":"17.0","2":"17.0","4":"-59","8":"-5","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4X","label":"Hunger Threshold","description":"","values":{"4":"0.0","5":"19.0","6":"1.0","8":"19.0","2":"19.0","4":"75","8":"-5","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.6M","name":"Auto Firework","description":"Switches to a firework and uses it when you press a bind.","category":"Misc","id":0,"settings":[
+{"field":"1","type":"4C","label":"Keybind","description":"","values":{"5":"false","9":"-1","3":"-1","1":"false","4":"84","8":"-11","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9","type":"4X","label":"Delay","description":"","values":{"4":"0.0","5":"20.0","6":"1.0","8":"0.0","2":"0.0","4":"-2","8":"-11","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0","type":"4j","label":"Switch Back","description":"","values":{"1":"true","7":"true","4":"122","8":"-11","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9O","type":"4X","label":"Switch Delay","description":"Delay after using firework before switching back.","values":{"4":"0.0","5":"20.0","6":"1.0","8":"0.0","2":"0.0","4":"55","8":"-11","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.6s","name":"Auto Log","description":"Automatically logs off when someone is near you","category":"Misc","id":0,"settings":[
+{"field":"0","type":"4X","label":"Keybind","description":"","values":{"4":"5.0","5":"360.0","6":"1.0","8":"50.0","2":"50.0","4":"-120","8":"37","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"2","type":"49","label":"Webhook","description":"","values":{"5":"","6":"","4":"-36","8":"37","1":"false","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4j","label":"Ignore Friends","description":"","values":{"1":"true","7":"true","4":"-78","8":"37","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.6V","name":"Auto Loot","description":"Automatically Loots for you","category":"Misc","id":0,"settings":[
+{"field":"9","type":"4C","label":"Activate Key","description":"Hold this key to loot","values":{"5":"false","9":"71","3":"71","1":"false","4":"-82","8":"71","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6","type":"4X","label":"Keybind","description":"","values":{"4":"1.0","5":"15.0","6":"1.0","8":"0.0","2":"0.0","4":"-113","8":"71","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4X","label":"Minimum Pearls","description":"Minimum Pearls to drop","values":{"4":"1.0","5":"15.0","6":"1.0","8":"0.0","2":"0.0","4":"55","8":"71","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.67","name":"Auto Mine","description":"Module that allows players to automatically mine","category":"Misc","id":0,"settings":[
+{"field":"1","type":"4j","label":"Lock View","description":"","values":{"1":"true","7":"true","4":"113","8":"-9","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"2","type":"4X","label":"Keybind","description":"","values":{"4":"-180.0","5":"180.0","6":"0.1","8":"0.0","2":"0.0","4":"-94","8":"-9","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9","type":"4X","label":"Keybind","description":"","values":{"4":"-180.0","5":"180.0","6":"0.1","8":"0.0","2":"0.0","4":"94","8":"-9","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.6Q","name":"Auto Reconnect","description":"Automatically reconnects when disconnected from a server","category":"Misc","id":0,"settings":[
+{"field":"6","type":"4X","label":"Delay","description":"The amount of seconds to wait before reconnecting to the server","values":{"4":"3.5","5":"60.0","6":"0.1","8":"0.0","2":"0.0","4":"-107","8":"-51","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3","type":"4j","label":"Hide Buttons","description":"Will hide the buttons related to Auto Reconnect","values":{"1":"false","7":"false","4":"-108","8":"-51","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9","type":"4j","label":"Send On Join","description":"Send a command when you reconnect to the server","values":{"1":"false","7":"false","4":"-123","8":"-51","1":"false","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"2","type":"49","label":"On Join Command","description":"The command to send when you reconnect","values":{"5":"/home 1","6":"/home 1","4":"110","8":"-51","1":"false","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.6H","name":"Auto Respawn","description":"Automatically respawns you when you die","category":"Misc","id":0,"settings":[
+{"field":"8","type":"4X","label":"Delay","description":"Ticks to wait on the death screen before respawning (20 = 1 second)","values":{"4":"0.0","5":"100.0","6":"1.0","8":"0.0","2":"0.0","4":"33","8":"119","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.6o","name":"Auto Tool","description":"Module that automatically switches to best tool","category":"Misc","id":0,"settings":[
+{"field":"0","type":"4j","label":"Anti Break","description":"","values":{"1":"true","7":"true","4":"-16","8":"53","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8","type":"4X","label":"Anti Break Percentage","description":"","values":{"4":"1.0","5":"100.0","6":"1.0","8":"5.0","2":"5.0","4":"-39","8":"53","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.61","name":"Auto Tpa","description":"Module that helps you teleport streamers to you","category":"Misc","id":0,"settings":[
+{"field":"5","type":"4Y","label":"Delay","description":"","values":{"3":"1.0","8":"80.0","9":"1.0","4":"10.0","2":"30.0","7":"10.0","6":"30.0","4":"44","8":"-32","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8","type":"4e","label":"Mode","description":"","values":{"3":"1","4":"1","4":"-11","8":"-32","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1","type":"49","label":"Player","description":"","values":{"5":"DrDonutt","6":"DrDonutt","4":"110","8":"-32","1":"false","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.6B","name":"Auto Walk","description":"Automatically walks in a chosen direction","category":"Misc","id":0,"settings":[
+{"field":"8","type":"4e","label":"Direction","description":"The direction to walk in","values":{"3":"0","4":"0","4":"-15","8":"-23","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.6b","name":"Cord Snapper","description":"Sends base coordinates to a Discord webhook","category":"Misc","id":0,"settings":[
+{"field":"6","type":"4C","label":"Activate Key","description":"","values":{"5":"false","9":"-1","3":"-1","1":"false","4":"44","8":"-113","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1","type":"49","label":"Webhook","description":"","values":{"5":"","6":"","4":"100","8":"-113","1":"false","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.66","name":"Elytra Glide","description":"Starts flying when attempting to use a firework","category":"Misc","id":0,"settings":[
+]}
+,
+{"class":"dev.krypton.6S","name":"FakePlayer","description":"Spawns a client-side fake player you can hit and interact with","category":"Misc","id":0,"settings":[
+{"field":"6","type":"4X","label":"Health","description":"Health of the fake player","values":{"4":"1.0","5":"20.0","6":"1.0","8":"20.0","2":"20.0","4":"-59","8":"-24","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4j","label":"Copy Inventory","description":"Copies your armor and held items onto the fake player","values":{"1":"true","7":"true","4":"53","8":"-24","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0","type":"4j","label":"Respawn","description":"Respawns the fake player if it gets removed","values":{"1":"true","7":"true","4":"66","8":"-24","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.6c","name":"Fast Place","description":"Spams use action.","category":"Misc","id":0,"settings":[
+{"field":"8","type":"4j","label":"Only XP","description":"","values":{"1":"false","7":"false","4":"-27","8":"-78","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1","type":"4j","label":"Blocks","description":"","values":{"1":"true","7":"true","4":"16","8":"-78","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4j","label":"Items","description":"","values":{"1":"true","7":"true","4":"91","8":"-78","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4X","label":"Delay","description":"","values":{"4":"0.0","5":"10.0","6":"1.0","8":"0.0","2":"0.0","4":"-39","8":"-78","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.63","name":"Freecam","description":"Lets you move freely around the world without actually moving","category":"Misc","id":0,"settings":[
+{"field":"8m","type":"4X","label":"Speed","description":"","values":{"4":"1.0","5":"10.0","6":"0.1","8":"1.0","2":"1.0","4":"-89","8":"-70","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8p","type":"4j","label":"Continue Walking","description":"Keeps the player moving if you enter freecam while holding a movement key","values":{"1":"true","7":"true","4":"106","8":"-70","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.6u","name":"Key Pearl","description":"Switches to an ender pearl and throws it when you press a bind","category":"Misc","id":0,"settings":[
+{"field":"2","type":"4C","label":"Activate Key","description":"","values":{"5":"false","9":"-1","3":"-1","1":"false","4":"118","8":"51","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0","type":"4X","label":"Delay","description":"","values":{"4":"0.0","5":"20.0","6":"1.0","8":"0.0","2":"0.0","4":"-96","8":"51","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1","type":"4j","label":"Switch Back","description":"","values":{"1":"true","7":"true","4":"48","8":"51","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8","type":"4X","label":"Switch Delay","description":"Delay after throwing pearl before switching back","values":{"4":"0.0","5":"20.0","6":"1.0","8":"0.0","2":"0.0","4":"107","8":"51","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4j","label":"Silent Switch","description":"Prevents Switching to another slot when throwing pearls.","values":{"1":"false","7":"false","4":"-106","8":"51","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.6N","name":"Key Wind Charge","description":"Uses Wind Charge when you press the assigned key.","category":"Misc","id":0,"settings":[
+{"field":"4","type":"4C","label":"Activate Key","description":"","values":{"5":"false","9":"-1","3":"-1","1":"false","4":"22","8":"97","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"2","type":"4X","label":"Use Delay","description":"","values":{"4":"0.0","5":"20.0","6":"1.0","8":"0.0","2":"0.0","4":"107","8":"97","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1","type":"4j","label":"Switch Back","description":"","values":{"1":"true","7":"true","4":"91","8":"97","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8","type":"4X","label":"Switch Delay","description":"Delay after using Wind Charge before switching back.","values":{"4":"0.0","5":"20.0","6":"1.0","8":"0.0","2":"0.0","4":"-59","8":"97","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6","type":"4j","label":"Silent Switch","description":"Prevents Switching to another slot when Using Wind Charges.","values":{"1":"false","7":"false","4":"62","8":"97","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.6y","name":"Name Protect","description":"Replaces your name with given one.","category":"Misc","id":0,"settings":[
+{"field":"0","type":"49","label":"Keybind","description":"","values":{"5":"Player","6":"Player","4":"76","8":"41","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4j","label":"Hide Others Names","description":"Hides other players' nametags","values":{"1":"false","7":"false","4":"78","8":"41","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.68","name":"Skin Protect","description":"Changes player skins to a specified player's skin","category":"Misc","id":0,"settings":[
+{"field":"3","type":"49","label":"Skin Owner","description":"Username of the player whose skin to use","values":{"5":"Krypton","6":"Krypton","4":"-7","8":"-46","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8","type":"4j","label":"Change Own Skin","description":"Changes your own skin","values":{"1":"true","7":"true","4":"22","8":"-46","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4j","label":"Change Others Skin","description":"Changes other players' skins","values":{"1":"true","7":"true","4":"92","8":"-46","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.6F","name":"Sprint","description":"Module that automatically sprints for you","category":"Misc","id":0,"settings":[
+]}
+,
+{"class":"dev.krypton.6W","name":"Weather Notifier","description":"Notifies you when the weather changes","category":"Misc","id":0,"settings":[
+{"field":"8","type":"4T","label":"Keybind","description":"","values":{"4":"43.07691955566406","4":"41","8":"-124","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8j","type":"4T","label":"Keybind","description":"","values":{"4":"212.0","4":"-118","8":"-124","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8b","type":"4T","label":"Keybind","description":"","values":{"4":"0.0","4":"-21","8":"-124","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3","type":"4d","label":"Position","description":"","values":{"7":"-1","2":"-1","5":"-1","3":"-1","1":"0","9":"0","4":"0","4":"-32","8":"-124","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.6k","name":"Admin List","description":"Shows online admins with skin heads. Uses the main HUD opacity.","category":"Donut","id":0,"settings":[
+{"field":"3v","type":"4T","label":"Accent Color","description":"Accent color for this HUD only","values":{"4":"261.29034423828125","4":"41","8":"88","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4D","label":"Admins","description":"Admin IGNs to watch for in the tab list","values":{"5":"0","4":"17","8":"88","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3g","type":"4j","label":"Show Offline","description":"Also list watched admins that are offline, dimmed","values":{"1":"false","7":"false","4":"121","8":"88","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4d","label":"Keybind","description":"","values":{"7":"-1","2":"-1","5":"-1","3":"-1","1":"0","9":"0","4":"0","4":"62","8":"88","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.59","name":"Anti Trap","description":"Module that helps you escape Polish traps","category":"Donut","id":0,"settings":[
+]}
+,
+{"class":"dev.krypton.5I","name":"Auto Sell","description":"Automatically Sells Chosen Item","category":"Donut","id":0,"settings":[
+{"field":"9","type":"4e","label":"Mode","description":"","values":{"3":"0","4":"0","4":"-83","8":"-93","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3","type":"4h","label":"Item","description":"","values":{"7":"null","4":"-127","8":"-93","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6","type":"4E","label":"Items","description":"Item types to sell — each tick delivers one type, cycling through all selected","values":{"4":"44","8":"-93","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1","type":"4j","label":"Quick Deliver","description":"Move all matching items at once using vanilla shift-double-click pattern","values":{"1":"true","7":"true","4":"-119","8":"-93","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4X","label":"Delay","description":"What should be delay in ticks","values":{"4":"0.0","5":"20.0","6":"1.0","8":"2.0","2":"2.0","4":"59","8":"-93","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8","type":"49","label":"Who To Sell","description":"","values":{"5":"","6":"","4":"-45","8":"-93","1":"false","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5l","name":"Auto Spawner Sell","description":"Automatically drops chosen items from spawner and sells them","category":"Donut","id":0,"settings":[
+{"field":"68","type":"4h","label":"Keybind","description":"","values":{"7":"null","4":"-9","8":"100","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6g","type":"4X","label":"Drop Delay","description":"How often it should start dropping items in minutes","values":{"4":"0.0","5":"120.0","6":"1.0","8":"30.0","2":"30.0","4":"41","8":"100","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4X","label":"Page Amount","description":"How many pages should it drop before selling","values":{"4":"1.0","5":"10.0","6":"1.0","8":"2.0","2":"2.0","4":"-32","8":"100","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6j","type":"4X","label":"Page Switch Delay","description":"How often it should switch pages in seconds","values":{"4":"0.0","5":"720.0","6":"1.0","8":"4.0","2":"4.0","4":"-15","8":"100","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6q","type":"4X","label":"Keybind","description":"","values":{"4":"0.0","5":"20.0","6":"1.0","8":"1.0","2":"1.0","4":"-22","8":"100","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8","type":"49","label":"Keybind","description":"","values":{"5":"","6":"","4":"-5","8":"100","1":"false","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6D","type":"49","label":"Min Delivery Left","description":"Minimum remaining delivery amount to accept an order (supports K/M/B, 0 = no filter)","values":{"5":"0","6":"0","4":"-60","8":"100","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6","type":"4j","label":"Auto Clear","description":"Automatically clear spawner when it reaches threshold","values":{"1":"true","7":"true","4":"-124","8":"100","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"2","type":"4X","label":"Clear Threshold","description":"Clear spawner when fill percentage exceeds this value","values":{"4":"1.0","5":"100.0","6":"1.0","8":"80.0","2":"80.0","4":"62","8":"100","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1","type":"4j","label":"Quick Deliver","description":"Move all matching items at once using vanilla shift-double-click pattern","values":{"1":"true","7":"true","4":"-125","8":"100","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5w","name":"Fake Pay","description":"Sends a fake pay message in chat","category":"Donut","id":0,"settings":[
+{"field":"6","type":"4e","label":"Trigger","description":"Command: typing /pay <player> <amount> in chat triggers the fake pay. Keybind: press the activate key","values":{"3":"0","4":"0","4":"27","8":"68","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"49","label":"Player","description":"The player name to fake pay","values":{"5":"","6":"","4":"-100","8":"68","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"2","type":"49","label":"Amount","description":"The amount to fake pay","values":{"5":"1","6":"1","4":"-75","8":"68","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3","type":"4C","label":"Activate Key","description":"","values":{"5":"false","9":"-1","3":"-1","1":"false","4":"98","8":"68","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9","type":"4j","label":"FakeStats Compat","description":"Deduct pay amount from FakeStats money","values":{"1":"false","7":"false","4":"81","8":"68","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1","type":"4j","label":"Action Bar","description":"Also show the message above the hotbar, the way the server does","values":{"1":"true","7":"true","4":"59","8":"68","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5R","name":"Fake Stats","description":"Fake statistics on scoreboard","category":"Donut","id":0,"settings":[
+{"field":"5","type":"4e","label":"Server","description":"","values":{"3":"0","4":"0","4":"-105","8":"-83","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3","type":"49","label":"Money","description":"","values":{"5":"999M","6":"999M","4":"25","8":"-83","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"2","type":"49","label":"Shards","description":"","values":{"5":"999M","6":"999M","4":"-68","8":"-83","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1","type":"49","label":"Kills","description":"","values":{"5":"999","6":"999","4":"-48","8":"-83","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6","type":"49","label":"Deaths","description":"","values":{"5":"999","6":"999","4":"-106","8":"-83","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1o","type":"49","label":"Keybind","description":"","values":{"5":"999d","6":"999d","4":"-78","8":"-83","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4D","label":"Rules","description":"pattern=value, e.g. Money (.+)=999M  —  group 1 is replaced","values":{"5":"0","4":"106","8":"-83","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5O","name":"Item Dropper","description":"Automatically drops chosen items from spawner","category":"Donut","id":45,"settings":[
+{"field":"4","type":"4e","label":"From","description":"","values":{"3":"0","4":"0","4":"-105","8":"58","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"2","type":"4e","label":"Drop Mode","description":"","values":{"3":"1","4":"1","4":"-83","8":"58","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4h","label":"Keybind","description":"","values":{"7":"null","4":"19","8":"58","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0","type":"4X","label":"Batch Delay","description":"How long to wait after a batch is dropped, in minutes","values":{"4":"0.0","5":"120.0","6":"1.0","8":"30.0","2":"30.0","4":"8","8":"58","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9","type":"4X","label":"Page Amount","description":"How many pages should it drop before waiting","values":{"4":"1.0","5":"10.0","6":"1.0","8":"2.0","2":"2.0","4":"-28","8":"58","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3","type":"4X","label":"Page Switch Delay","description":"How often it should switch pages in ticks","values":{"4":"5.0","5":"120.0","6":"1.0","8":"40.0","2":"40.0","4":"-58","8":"58","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5J","name":"Netherite Finder","description":"Finds netherites","category":"Donut","id":320,"settings":[
+{"field":"3","type":"4X","label":"Alpha","description":"","values":{"4":"1.0","5":"255.0","6":"1.0","8":"125.0","2":"125.0","4":"24","8":"-67","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4X","label":"Range","description":"","values":{"4":"1.0","5":"10.0","6":"1.0","8":"5.0","2":"5.0","4":"-75","8":"-67","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5G","name":"Spawner Protect","description":"Automatically mines spawners when someone is close","category":"Donut","id":5,"settings":[
+{"field":"5","type":"4X","label":"Keybind","description":"","values":{"4":"4.0","5":"20.0","6":"1.0","8":"8.0","2":"8.0","4":"-116","8":"-52","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0q","type":"4X","label":"Emergency Distance","description":"","values":{"4":"2.0","5":"10.0","6":"1.0","8":"4.0","2":"4.0","4":"81","8":"-52","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6","type":"4X","label":"Confirmation Delay","description":"Ticks to wait before confirming spawner is broken (for high ping)","values":{"4":"20.0","5":"100.0","6":"1.0","8":"30.0","2":"30.0","4":"10","8":"-52","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0M","type":"4X","label":"World Load Delay","description":"Ticks to wait after teleport for world to load","values":{"4":"20.0","5":"200.0","6":"10.0","8":"60.0","2":"60.0","4":"-46","8":"-52","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0k","type":"4j","label":"Ignore Friends","description":"","values":{"1":"true","7":"true","4":"65","8":"-52","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0r","type":"4j","label":"Clear Inventory","description":"","values":{"1":"false","7":"false","4":"-34","8":"-52","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0X","type":"4j","label":"Store In Echest","description":"","values":{"1":"true","7":"true","4":"-65","8":"-52","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"06","type":"4j","label":"Block Break Detection","description":"Detects blocks being broken in loaded chunks and logs out after threshold","values":{"1":"false","7":"false","4":"46","8":"-52","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0K","type":"4X","label":"Break Threshold","description":"Number of block breaks before logging out","values":{"4":"1.0","5":"20.0","6":"1.0","8":"5.0","2":"5.0","4":"102","8":"-52","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0x","type":"49","label":"Webhook","description":"","values":{"5":"","6":"","4":"-50","8":"-52","1":"false","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5y","name":"Hole ESP","description":"Shows holes to check if someone has already found the base","category":"BaseFinding","id":16,"settings":[
+{"field":"1","type":"4X","label":"Render Distance","description":"Chunk radius around the player that gets scanned and kept","values":{"4":"1.0","5":"32.0","6":"1.0","8":"8.0","2":"8.0","4":"-102","8":"-30","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0","type":"4X","label":"Min Depth","description":"","values":{"4":"1.0","5":"20.0","6":"1.0","8":"4.0","2":"4.0","4":"81","8":"-30","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4j","label":"1x1 Holes","description":"","values":{"1":"true","7":"true","4":"-25","8":"-30","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3","type":"4j","label":"3x1 Holes","description":"","values":{"1":"true","7":"true","4":"99","8":"-30","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"2","type":"4X","label":"Alpha","description":"","values":{"4":"1.0","5":"255.0","6":"1.0","8":"120.0","2":"120.0","4":"-7","8":"-30","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.58","name":"Light Finder","description":"Renders all light sections for base finding","category":"BaseFinding","id":64,"settings":[
+{"field":"9","type":"4T","label":"Keybind","description":"","values":{"4":"60.0","4":"40","8":"-99","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6","type":"4X","label":"Alpha","description":"","values":{"4":"0.0","5":"255.0","6":"1.0","8":"76.0","2":"76.0","4":"-126","8":"-99","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1","type":"4X","label":"Render Distance","description":"Chunks around you that are drawn","values":{"4":"1.0","5":"32.0","6":"1.0","8":"8.0","2":"8.0","4":"87","8":"-99","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1p","type":"4j","label":"Shade By Level","description":"Darken the colour with the light level, so a source reads brighter than the falloff around it. Off draws every lit block flat","values":{"1":"true","7":"true","4":"-56","8":"-99","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5F","name":"Sus Chunk Finder","description":"Finds probable base locations using plant and amethyst growth","category":"BaseFinding","id":3,"settings":[
+{"field":"1f","type":"4X","label":"Simulation Distance","description":"IF YOU ARE ON DONUTSMP DOOO NOOOT TOUCH IT keep it 4 this is view distance server side","values":{"4":"2.0","5":"16.0","6":"1.0","8":"4.0","2":"4.0","4":"-3","8":"31","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"13","type":"4X","label":"Sensitivity","description":"Minimum grown things needed to mark chunk as sus","values":{"4":"1.0","5":"20.0","6":"1.0","8":"3.0","2":"3.0","4":"86","8":"31","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1G","type":"4j","label":"Smart Adjustment","description":"In areas with heavy overlap, only show the most-overlapped chunks instead of the whole flooded area","values":{"1":"false","7":"false","4":"108","8":"31","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1u","type":"4j","label":"Separate Detections","description":"Draw every detection as its own colored overlay instead of adding them into one score where an ungrown find from one wipes out the others","values":{"1":"false","7":"false","4":"72","8":"31","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1s","type":"4j","label":"Kelp","description":"","values":{"1":"true","7":"true","4":"11","8":"31","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1I","type":"4T","label":"Kelp Color","description":"","values":{"4":"200.00001525878906","4":"118","8":"31","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1M","type":"4j","label":"Cave Vines","description":"","values":{"1":"true","7":"true","4":"127","8":"31","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"14","type":"4T","label":"Cave Vines Color","description":"","values":{"4":"37.647056579589844","4":"-123","8":"31","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1E","type":"4j","label":"Vines","description":"","values":{"1":"true","7":"true","4":"0","8":"31","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6","type":"4T","label":"Vines Color","description":"","values":{"4":"138.0","4":"-109","8":"31","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"17","type":"4j","label":"Amethyst","description":"","values":{"1":"true","7":"true","4":"124","8":"31","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1h","type":"4T","label":"Keybind","description":"","values":{"4":"269.0909118652344","4":"-95","8":"31","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1t","type":"4j","label":"Bamboo","description":"","values":{"1":"true","7":"true","4":"-48","8":"31","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0","type":"4T","label":"Bamboo Color","description":"","values":{"4":"70.5882339477539","4":"-81","8":"31","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9","type":"4j","label":"Cocoa","description":"","values":{"1":"true","7":"true","4":"-114","8":"31","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1X","type":"4T","label":"Cocoa Color","description":"","values":{"4":"27.27272605895996","4":"-67","8":"31","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1_","type":"4j","label":"Bee Nest","description":"Bee nests with honey means someone loaded the chunk","values":{"1":"true","7":"true","4":"-100","8":"31","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1g","type":"4T","label":"Bee Nest Color","description":"","values":{"4":"51.76470947265625","4":"-39","8":"31","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"2","type":"4X","label":"Alpha","description":"","values":{"4":"10.0","5":"255.0","6":"1.0","8":"80.0","2":"80.0","4":"-20","8":"31","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4T","label":"Keybind","description":"","values":{"4":"0.0","4":"37","8":"31","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1l","type":"4j","label":"Hole Filter","description":"Hide a whole connected group of sus chunks once a dug hole turns up near any chunk in it","values":{"1":"false","7":"false","4":"-28","8":"31","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1","type":"4X","label":"Hole Distance","description":"How far a hole may sit from a sus chunk and still throw its group away: 0 is inside the chunk itself, 1 is the ring around it","values":{"4":"0.0","5":"8.0","6":"1.0","8":"1.0","2":"1.0","4":"-14","8":"31","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5W","name":"Sus Chunk V2","description":"Second take on finding probable base locations, with smart filtering of the noise","category":"BaseFinding","id":32,"settings":[
+{"field":"65","type":"4X","label":"Simulation Distance","description":"The server's simulation distance. One owed block clears every chunk this far around it. Too low and disproved chunks stay red; too high and real ones get cleared","values":{"4":"2.0","5":"16.0","6":"1.0","8":"4.0","2":"4.0","4":"-3","8":"-80","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6y","type":"4T","label":"Chunk Color","description":"","values":{"4":"0.0","4":"37","8":"-80","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6p","type":"4X","label":"Keybind","description":"","values":{"4":"0.0","5":"255.0","6":"1.0","8":"40.0","2":"40.0","4":"-20","8":"-80","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6d","type":"4j","label":"Smart Adjustment","description":"Only show a chunk once enough is flagged around it. Areas with nothing to flag, like a bare desert, stop counting as sus","values":{"1":"true","7":"true","4":"61","8":"-80","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6c","type":"4X","label":"Min Flag","description":"Flags needed around a chunk before it is shown","values":{"4":"1.0","5":"500.0","6":"1.0","8":"40.0","2":"40.0","4":"-113","8":"-80","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9","type":"4j","label":"Enclosure","description":"Also require cleared chunks on three of a chunk's four sides, the outline a player's ticking square leaves. Drops the rim that forms along the edge of an unreadable biome","values":{"1":"true","7":"true","4":"-69","8":"-80","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6V","type":"4X","label":"Unknown Alpha","description":"Alpha for chunks nothing has cleared but nothing supports either; 0 hides them","values":{"4":"0.0","5":"255.0","6":"1.0","8":"0.0","2":"0.0","4":"-51","8":"-80","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1","type":"4j","label":"Hole Filter","description":"Drop candidate chunks a dug hole turns up in or beside. Unlike a rule, a hole only takes out its own chunk and the rings around it","values":{"1":"false","7":"false","4":"-28","8":"-80","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6x","type":"4X","label":"Hole Distance","description":"How far a hole may sit from a candidate chunk and still take it off the map: 0 is inside the chunk itself, 1 is the ring around it","values":{"4":"0.0","5":"8.0","6":"1.0","8":"2.0","2":"2.0","4":"-14","8":"-80","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5k","name":"Suspicious ESP","description":"Detects suspicious entities and blocks","category":"BaseFinding","id":10,"settings":[
+{"field":"9","type":"4j","label":"Wandering Traders","description":"","values":{"1":"true","7":"true","4":"75","8":"-109","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1T","type":"4j","label":"Villagers","description":"","values":{"1":"true","7":"true","4":"-92","8":"-109","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1x","type":"4j","label":"Keybind","description":"","values":{"1":"true","7":"true","4":"-46","8":"-109","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4j","label":"Pillagers","description":"","values":{"1":"true","7":"true","4":"-31","8":"-109","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1i","type":"4j","label":"Deepslate","description":"","values":{"1":"false","7":"false","4":"3","8":"-109","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"12","type":"4j","label":"Rotated Deepslate","description":"","values":{"1":"true","7":"true","4":"5","8":"-109","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1","type":"4j","label":"Vines","description":"","values":{"1":"true","7":"true","4":"-81","8":"-109","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1v","type":"4j","label":"Kelp","description":"","values":{"1":"true","7":"true","4":"114","8":"-109","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4j","label":"Amethyst Clusters","description":"","values":{"1":"true","7":"true","4":"29","8":"-109","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"10","type":"4X","label":"Alpha","description":"","values":{"4":"1.0","5":"255.0","6":"1.0","8":"100.0","2":"100.0","4":"33","8":"-109","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1Q","type":"4j","label":"Tracers","description":"","values":{"1":"false","7":"false","4":"-6","8":"-109","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8","type":"4X","label":"Render Distance","description":"Chunk radius around the player that gets scanned and kept","values":{"4":"1.0","5":"32.0","6":"1.0","8":"8.0","2":"8.0","4":"60","8":"-109","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"2","type":"4X","label":"Deepslate Min Y","description":"","values":{"4":"-64.0","5":"128.0","6":"1.0","8":"16.0","2":"16.0","4":"43","8":"-109","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1t","type":"4X","label":"Deepslate Max Y","description":"","values":{"4":"-64.0","5":"320.0","6":"1.0","8":"128.0","2":"128.0","4":"-68","8":"-109","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5_","name":"Tunnel Base Finder","description":"Finds bases digging tunnel","category":"BaseFinding","id":5,"settings":[
+{"field":"1N","type":"4z","label":"Storage Blocks","description":"","values":{"4":"-31","8":"78","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"14","type":"4X","label":"Minimum Storage","description":"","values":{"4":"1.0","5":"500.0","6":"1.0","8":"100.0","2":"100.0","4":"85","8":"78","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"19","type":"4j","label":"Spawners","description":"","values":{"1":"true","7":"true","4":"-46","8":"78","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1w","type":"4j","label":"Auto Totem Buy","description":"","values":{"1":"true","7":"true","4":"109","8":"78","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1_","type":"4X","label":"Totem Slot","description":"","values":{"4":"1.0","5":"9.0","6":"1.0","8":"8.0","2":"8.0","4":"74","8":"78","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1q","type":"4j","label":"Auto Mend","description":"Automatically repairs pickaxe.","values":{"1":"true","7":"true","4":"90","8":"78","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1I","type":"4X","label":"XP Bottle Slot","description":"","values":{"4":"1.0","5":"9.0","6":"1.0","8":"9.0","2":"9.0","4":"80","8":"78","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"13","type":"4j","label":"Discord Notification","description":"","values":{"1":"false","7":"false","4":"51","8":"78","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1j","type":"49","label":"Webhook","description":"","values":{"5":"","6":"","4":"-94","8":"78","1":"false","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1z","type":"4j","label":"Totem Check","description":"","values":{"1":"true","7":"true","4":"-77","8":"78","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1T","type":"4j","label":"Auto Sell","description":"Automatically sells everything except hotbar.","values":{"1":"false","7":"false","4":"-74","8":"78","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1U","type":"4X","label":"Totem Check Time","description":"","values":{"4":"1.0","5":"120.0","6":"1.0","8":"20.0","2":"20.0","4":"61","8":"78","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4W","label":"","description":"","values":{}}]}
+,
+{"class":"dev.krypton.5v","name":"Seed Chunk Finder","description":"Finds suspicious chunks using configurable server seed","category":"BaseFinding","id":7,"settings":[
+{"field":"9","type":"49","label":"Server Seed","description":"","values":{"5":"","6":"","4":"42","8":"-104","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.6_","name":"Aspect Ratio","description":"Stretches the world like playing on a different resolution","category":"Render","id":0,"settings":[
+{"field":"0","type":"4e","label":"Mode","description":"Preset: force a render aspect ratio like 4:3. Custom: free X/Y stretch multipliers","values":{"3":"0","4":"0","4":"25","8":"-95","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9","type":"4e","label":"Ratio","description":"The aspect ratio the world is rendered at, then stretched to fill the window","values":{"3":"0","4":"0","4":"66","8":"-95","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4X","label":"Stretch X","description":"Horizontal stretch multiplier (>1 = wider/fatter)","values":{"4":"0.25","5":"4.0","6":"0.01","8":"1.33","2":"1.33","4":"112","8":"-95","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4X","label":"Stretch Y","description":"Vertical stretch multiplier (>1 = taller)","values":{"4":"0.25","5":"4.0","6":"0.01","8":"1.0","2":"1.0","4":"-108","8":"-95","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6","type":"4j","label":"Stretch Hand","description":"Also stretch the first-person hand","values":{"1":"true","7":"true","4":"-66","8":"-95","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.6v","name":"Block ESP","description":"Highlights specific blocks through walls","category":"Render","id":0,"settings":[
+{"field":"1","type":"4X","label":"Alpha","description":"","values":{"4":"1.0","5":"255.0","6":"1.0","8":"125.0","2":"125.0","4":"69","8":"-103","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6","type":"4j","label":"Tracers","description":"Draws a line from your crosshair to the block","values":{"1":"false","7":"false","4":"-112","8":"-103","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0","type":"4X","label":"Render Distance","description":"Chunk radius around the player that gets scanned and kept","values":{"4":"1.0","5":"32.0","6":"1.0","8":"8.0","2":"8.0","4":"-51","8":"-103","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"43","type":"4P","label":"Blocks","description":"","values":{"4":"20","8":"-103","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.62","name":"Block Notifier","description":"Notifies you when specific blocks are detected","category":"Render","id":0,"settings":[
+{"field":"0U","type":"4T","label":"Accent Color","description":"Accent color for this HUD only","values":{"4":"261.29034423828125","4":"41","8":"-121","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0O","type":"4z","label":"Blocks","description":"","values":{"4":"20","8":"-121","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"2","type":"4d","label":"Position","description":"","values":{"7":"-1","2":"-1","5":"-1","3":"-1","1":"0","9":"0","4":"0","4":"-32","8":"-121","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.6K","name":"Block Outline","description":"Customizes the outline around the block you're looking at","category":"Render","id":0,"settings":[
+{"field":"5S","type":"4e","label":"Style","description":"Shape follows the block's real hitbox, Block is always a full cube, Face only marks the side you are looking at","values":{"3":"0","4":"0","4":"41","8":"-66","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4T","label":"Color","description":"Outline color; alpha sets the opacity","values":{"4":"0.0","4":"-118","8":"-66","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5Y","type":"4X","label":"Width","description":"Line thickness in pixels","values":{"4":"1.0","5":"10.0","6":"0.5","8":"2.5","2":"2.5","4":"-21","8":"-66","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0","type":"4j","label":"Rainbow","description":"Cycle the outline through the hue wheel","values":{"1":"false","7":"false","4":"76","8":"-66","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5a","type":"4X","label":"Rainbow Speed","description":"Seconds-ish per full cycle, higher is faster","values":{"4":"1.0","5":"10.0","6":"1.0","8":"3.0","2":"3.0","4":"-83","8":"-66","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9","type":"4j","label":"Pulse","description":"Breathe the outline opacity","values":{"1":"false","7":"false","4":"14","8":"-66","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5C","type":"4j","label":"Fill","description":"Tint the selected block's faces","values":{"1":"false","7":"false","4":"111","8":"-66","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5H","type":"4T","label":"Fill Color","description":"Fill color; alpha sets the opacity","values":{"4":"0.0","4":"-48","8":"-66","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5k","type":"4j","label":"Fill Follows Color","description":"Fill takes the outline's hue (and rainbow), keeping only its own opacity","values":{"1":"true","7":"true","4":"49","8":"-66","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5I","type":"4j","label":"Smooth","description":"Glide between blocks and fade in and out instead of snapping","values":{"1":"true","7":"true","4":"-110","8":"-66","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.64","name":"Crosshair","description":"Replaces the vanilla crosshair with a customizable one","category":"Render","id":0,"settings":[
+{"field":"3j","type":"4X","label":"Gap","description":"Empty space between the center and each arm","values":{"4":"0.0","5":"10.0","6":"0.5","8":"0.0","2":"0.0","4":"41","8":"115","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4X","label":"Length","description":"Length of each arm","values":{"4":"0.5","5":"15.0","6":"0.5","8":"4.0","2":"4.0","4":"-118","8":"115","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3W","type":"4X","label":"Thickness","description":"Width of the arms","values":{"4":"0.5","5":"4.0","6":"0.5","8":"1.0","2":"1.0","4":"-21","8":"115","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3","type":"4T","label":"Keybind","description":"","values":{"4":"0.0","4":"76","8":"115","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4j","label":"Outline","description":"Black outline so the crosshair reads on bright backgrounds","values":{"1":"true","7":"true","4":"-83","8":"115","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3t","type":"4j","label":"Center Dot","description":"Square dot in the middle of the crosshair","values":{"1":"false","7":"false","4":"14","8":"115","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1","type":"4j","label":"T-Shaped","description":"Drops the top arm for a T-style crosshair","values":{"1":"false","7":"false","4":"111","8":"115","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8","type":"4j","label":"Red On Target","description":"Turns the crosshair red while aiming at an entity","values":{"1":"false","7":"false","4":"-48","8":"115","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6","type":"4j","label":"Show Cooldown","description":"Attack cooldown bar under the crosshair","values":{"1":"false","7":"false","4":"49","8":"115","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9","type":"4j","label":"Show Charge","description":"Draw progress while charging a bow, crossbow or trident","values":{"1":"false","7":"false","4":"-110","8":"115","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.6p","name":"Free Look","description":"Allows you to look around you without moving your head","category":"Render","id":0,"settings":[
+{"field":"8","type":"4e","label":"Mode","description":"","values":{"3":"1","4":"1","4":"106","8":"107","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"7t","type":"4X","label":"Sensitivity","description":"The higher the sensitivity, the higher the rotation speed","values":{"4":"1.0","5":"10.0","6":"1.0","8":"3.0","2":"3.0","4":"-89","8":"107","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"7s","type":"4e","label":"Arrow Lerp","description":"Linear interpolation to use for rotation","values":{"3":"0","4":"0","4":"9","8":"107","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"7Z","type":"4j","label":"Look Through Walls","description":"Lets the camera clip through walls to reveal caves and structures","values":{"1":"false","7":"false","4":"-59","8":"107","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3","type":"4j","label":"Arrow Keys","description":"Allows you to use arrow keys on your Keyboard","values":{"1":"false","7":"false","4":"14","8":"107","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"7o","type":"4X","label":"Arrow Speed","description":"Rotation speed when using keys","values":{"4":"1.0","5":"10.0","6":"1.0","8":"1.0","2":"1.0","4":"-18","8":"107","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"7M","type":"4j","label":"Invert Key Logic","description":"Inverts arrow rotation logic","values":{"1":"false","7":"false","4":"37","8":"107","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"7h","type":"4j","label":"Hold Mode","description":"Free look is only active while the keybind is held","values":{"1":"true","7":"true","4":"51","8":"107","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.6g","name":"Fullbright","description":"Lights up your world","category":"Render","id":0,"settings":[
+]}
+,
+{"class":"dev.krypton.6n","name":"HUD","description":"Customizable Display for client information","category":"Render","id":0,"settings":[
+{"field":"3i","type":"4j","label":"Watermark","description":"Shows client name watermark","values":{"1":"true","7":"true","4":"-61","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3H","type":"4j","label":"Watermark Text","description":"Show Krypton+ beside the KR mark","values":{"1":"false","7":"false","4":"-84","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3h","type":"4j","label":"Info Bar","description":"Shows the combined info pill (player/fps/time)","values":{"1":"true","7":"true","4":"84","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"33","type":"4j","label":"Player Name","description":"Shows player name in info bar","values":{"1":"true","7":"true","4":"54","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3n","type":"4j","label":"FPS","description":"Shows FPS in info bar","values":{"1":"true","7":"true","4":"28","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"30","type":"4j","label":"Time","description":"Shows time in info bar","values":{"1":"true","7":"true","4":"-8","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3a","type":"4j","label":"Ping","description":"Shows ping as a separate element","values":{"1":"true","7":"true","4":"-75","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3D","type":"4j","label":"TPS","description":"Shows server TPS as a separate element","values":{"1":"true","7":"true","4":"111","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3u","type":"4j","label":"BPS","description":"Shows blocks per second as a separate element","values":{"1":"true","7":"true","4":"92","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3k","type":"4j","label":"Modules","description":"Renders module array list","values":{"1":"true","7":"true","4":"-36","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3c","type":"4j","label":"Coordinates","description":"Shows player coordinates","values":{"1":"true","7":"true","4":"69","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"39","type":"4j","label":"Radar","description":"Shows radar with nearby entities","values":{"1":"true","7":"true","4":"-119","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"38","type":"4j","label":"Potions","description":"Shows active potion effects","values":{"1":"true","7":"true","4":"-41","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3x","type":"4j","label":"Hotkeys","description":"Shows module keybinds","values":{"1":"true","7":"true","4":"45","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"37","type":"4j","label":"Notifications","description":"Shows regular module toggle notifications","values":{"1":"true","7":"true","4":"117","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3M","type":"4X","label":"Opacity","description":"Controls the opacity of HUD elements","values":{"4":"0.0","5":"1.0","6":"0.05000000074505806","8":"0.75","2":"0.75","4":"61","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3S","type":"4e","label":"Sort Mode","description":"How to sort the module list","values":{"3":"0","4":"0","4":"-99","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3y","type":"4j","label":"Rainbow","description":"Enables rainbow coloring effect","values":{"1":"false","7":"false","4":"86","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4X","label":"Radar Size","description":"Controls the size of the radar","values":{"4":"60.0","5":"200.0","6":"5.0","8":"120.0","2":"120.0","4":"-22","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3A","type":"4X","label":"Radar Range","description":"Controls the detection range of the radar","values":{"4":"16.0","5":"128.0","6":"8.0","8":"64.0","2":"64.0","4":"27","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"36","type":"4X","label":"Notification Duration","description":"How long notifications stay visible (ms)","values":{"4":"1000.0","5":"5000.0","6":"100.0","8":"2500.0","2":"2500.0","4":"26","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3q","type":"4e","label":"Notification Corner","description":"Corner of the screen where notifications appear","values":{"3":"3","4":"3","4":"-13","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3W","type":"4j","label":"Notification Sound","description":"Play a sound when notifications appear (per-severity)","values":{"1":"false","7":"false","4":"49","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3f","type":"4T","label":"HUD Color","description":"Color for this module's elements: username, radar, watermark, info, potions, hotkeys, module list and notifications. Picking a color turns Rainbow off.","values":{"4":"261.29034423828125","4":"14","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3o","type":"4d","label":"Watermark Position","description":"","values":{"7":"-1","2":"-1","5":"-1","3":"-1","1":"0","9":"0","4":"0","4":"83","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6","type":"4d","label":"Info Position","description":"","values":{"7":"-1","2":"-1","5":"-1","3":"-1","1":"0","9":"0","4":"0","4":"115","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3g","type":"4d","label":"Ping Position","description":"","values":{"7":"-1","2":"-1","5":"-1","3":"-1","1":"0","9":"0","4":"0","4":"55","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3K","type":"4d","label":"Keybind","description":"","values":{"7":"-1","2":"-1","5":"-1","3":"-1","1":"0","9":"0","4":"0","4":"-7","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3l","type":"4d","label":"Keybind","description":"","values":{"7":"-1","2":"-1","5":"-1","3":"-1","1":"0","9":"0","4":"0","4":"-70","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3Q","type":"4d","label":"Radar Position","description":"","values":{"7":"-1","2":"-1","5":"-1","3":"-1","1":"0","9":"0","4":"0","4":"79","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3d","type":"4d","label":"Modules Position","description":"","values":{"7":"-1","2":"-1","5":"-1","3":"-1","1":"0","9":"0","4":"0","4":"-109","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3Z","type":"4d","label":"Keybind","description":"","values":{"7":"-1","2":"-1","5":"-1","3":"-1","1":"0","9":"0","4":"0","4":"98","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3p","type":"4d","label":"Coords Position","description":"","values":{"7":"-1","2":"-1","5":"-1","3":"-1","1":"0","9":"0","4":"0","4":"-33","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3j","type":"4d","label":"Hotkeys Position","description":"","values":{"7":"-1","2":"-1","5":"-1","3":"-1","1":"0","9":"0","4":"0","4":"29","8":"112","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3E","type":"4o","label":"","description":"","values":{"4":"-2147483648","5":"false","3":"-1"}}]}
+,
+{"class":"dev.krypton.6m","name":"Inventory HUD","description":"Shows inventory slots with stack counts and durability","category":"Render","id":0,"settings":[
+{"field":"8","type":"4T","label":"Accent Color","description":"Accent color for this HUD only","values":{"4":"261.29034423828125","4":"41","8":"44","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4X","label":"Scale","description":"Size of the inventory slots","values":{"4":"0.5","5":"3.0","6":"0.05","8":"1.25","2":"1.25","4":"29","8":"44","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4i","type":"4j","label":"Hotbar","description":"Also show the hotbar as a fourth row","values":{"1":"false","7":"false","4":"116","8":"44","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4d","label":"Inventory Position","description":"","values":{"7":"-1","2":"-1","5":"-1","3":"-1","1":"0","9":"0","4":"0","4":"62","8":"44","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.65","name":"Jump Circles","description":"Renders text ring at jump positions","category":"Render","id":0,"settings":[
+{"field":"1","type":"4X","label":"Live Time","description":"How long circles last in seconds","values":{"4":"0.5","5":"1.5","6":"0.1","8":"1.0","2":"1.0","4":"98","8":"6","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4X","label":"Scale","description":"Circle scale percentage","values":{"4":"10.0","5":"150.0","6":"5.0","8":"55.0","2":"55.0","4":"49","8":"6","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1y","type":"4X","label":"Alpha","description":"","values":{"4":"0.0","5":"255.0","6":"1.0","8":"150.0","2":"150.0","4":"66","8":"6","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3","type":"4X","label":"Spin Speed","description":"Rotation speed in degrees per second","values":{"4":"0.0","5":"200.0","6":"5.0","8":"60.0","2":"60.0","4":"27","8":"6","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0","type":"4j","label":"Fade Out","description":"Fade the circle over its lifetime","values":{"1":"true","7":"true","4":"18","8":"6","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6","type":"4j","label":"Shrink","description":"Shrink the circle before it disappears","values":{"1":"true","7":"true","4":"-35","8":"6","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.60","name":"Mob ESP","description":"Highlights mobs through walls","category":"Render","id":0,"settings":[
+{"field":"1","type":"4X","label":"Alpha","description":"","values":{"4":"1.0","5":"255.0","6":"1.0","8":"100.0","2":"100.0","4":"-94","8":"-28","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9","type":"4j","label":"Tracers","description":"Draws a line from your crosshair to the mob","values":{"1":"false","7":"false","4":"-73","8":"-28","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8","type":"4U","label":"Mobs","description":"","values":{"4":"-91","8":"-28","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.6f","name":"Name Tags","description":"Displays customizable nametags above players and items","category":"Render","id":0,"settings":[
+{"field":"6Q","type":"4j","label":"Players","description":"Show nametags on players","values":{"1":"true","7":"true","4":"-13","8":"74","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"63","type":"4j","label":"Items","description":"Show nametags on dropped items","values":{"1":"false","7":"false","4":"-105","8":"74","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6N","type":"4j","label":"Spawners","description":"Show nametags on mob spawners with entity type","values":{"1":"false","7":"false","4":"-46","8":"74","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4X","label":"Scale","description":"Scale of the nametag","values":{"4":"0.25","5":"3.0","6":"0.05","8":"1.0","2":"1.0","4":"101","8":"74","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6C","type":"4j","label":"Distance Scaling","description":"Shrink far away tags. Off keeps every tag the same readable size","values":{"1":"false","7":"false","4":"57","8":"74","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6c","type":"4X","label":"Min Scale","description":"Size multiplier a tag reaches at Max Range","values":{"4":"0.25","5":"1.0","6":"0.05","8":"0.6","2":"0.6","4":"-67","8":"74","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6h","type":"4j","label":"Ignore Self","description":"Don't render your own nametag","values":{"1":"true","7":"true","4":"-40","8":"74","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6m","type":"4j","label":"Ignore Friends","description":"Don't render friend nametags","values":{"1":"false","7":"false","4":"35","8":"74","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6V","type":"4X","label":"Max Range","description":"Maximum render distance","values":{"4":"10.0","5":"500.0","6":"10.0","8":"200.0","2":"200.0","4":"75","8":"74","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6R","type":"4j","label":"Health","description":"Show player health","values":{"1":"true","7":"true","4":"20","8":"74","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6d","type":"4j","label":"Ping","description":"Show player ping","values":{"1":"true","7":"true","4":"61","8":"74","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6_","type":"4j","label":"Distance","description":"Show distance to player","values":{"1":"false","7":"false","4":"71","8":"74","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6p","type":"4j","label":"Armor","description":"Show armor and held items","values":{"1":"true","7":"true","4":"-28","8":"74","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6S","type":"4T","label":"Name Color","description":"","values":{"4":"0.0","4":"100","8":"74","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"67","type":"4T","label":"Friend Color","description":"","values":{"4":"192.94119262695312","4":"118","8":"74","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4T","label":"Spawner Color","description":"","values":{"4":"277.17388916015625","4":"41","8":"74","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6n","type":"4T","label":"Background","description":"Color of the nametag background","values":{"4":"150.0","4":"-113","8":"74","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.6i","name":"Ore Sim","description":"Find ores using server seed","category":"Render","id":0,"settings":[
+{"field":"9","type":"49","label":"Server Seed","description":"","values":{"5":"","6":"","4":"-35","8":"-42","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6","type":"4X","label":"Keybind","description":"","values":{"4":"1.0","5":"10.0","6":"1.0","8":"5.0","2":"5.0","4":"99","8":"-42","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8","type":"4j","label":"Air Check On Load","description":"","values":{"1":"false","7":"false","4":"-84","8":"-42","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"2","type":"4j","label":"Air Check Recheck","description":"","values":{"1":"true","7":"true","4":"-61","8":"-42","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3","type":"4j","label":"Tracers","description":"","values":{"1":"false","7":"false","4":"-102","8":"-42","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4Z","label":"Selected Ores","description":"","values":{"4":"76","8":"-42","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.6q","name":"Pearl Trajectory","description":"Predicts projectile trajectory with landing indicator","category":"Render","id":0,"settings":[
+{"field":"2p","type":"4T","label":"Line Color","description":"","values":{"4":"251.61289978027344","4":"-63","8":"75","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"2e","type":"4T","label":"Landing Color","description":"","values":{"4":"251.61289978027344","4":"-122","8":"75","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"2n","type":"4j","label":"Accent Color","description":"Use the client accent color instead","values":{"1":"false","7":"false","4":"124","8":"75","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4j","label":"Landing Box","description":"Highlight the block where the projectile lands","values":{"1":"true","7":"true","4":"1","8":"75","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"2C","type":"4j","label":"Crosshair","description":"3D crosshair at the exact impact point","values":{"1":"true","7":"true","4":"122","8":"75","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6","type":"4j","label":"Beam","description":"Vertical beam at the landing position","values":{"1":"true","7":"true","4":"-49","8":"75","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"2G","type":"4X","label":"Beam Height","description":"","values":{"4":"1.0","5":"20.0","6":"1.0","8":"6.0","2":"6.0","4":"-76","8":"75","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9","type":"4j","label":"Gradient","description":"Fade the trajectory opacity along the path","values":{"1":"true","7":"true","4":"-103","8":"75","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"2E","type":"4j","label":"Entity Detection","description":"Detect and highlight entity hits","values":{"1":"true","7":"true","4":"42","8":"75","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"2i","type":"4j","label":"Other Players","description":"Show trajectories for other players holding throwables","values":{"1":"false","7":"false","4":"10","8":"75","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.6j","name":"Player ESP","description":"Renders players through walls","category":"Render","id":0,"settings":[
+{"field":"2","type":"4e","label":"Mode","description":"","values":{"3":"0","4":"0","4":"106","8":"21","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3E","type":"4X","label":"Alpha","description":"","values":{"4":"0.0","5":"255.0","6":"1.0","8":"100.0","2":"100.0","4":"68","8":"21","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0","type":"4X","label":"Line Width","description":"","values":{"4":"1.0","5":"10.0","6":"1.0","8":"1.0","2":"1.0","4":"-24","8":"21","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"34","type":"4j","label":"Keybind","description":"","values":{"1":"false","7":"false","4":"-7","8":"21","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3r","type":"4X","label":"Thickness","description":"","values":{"4":"0.1","5":"5.0","6":"0.1","8":"0.4","2":"0.4","4":"-15","8":"21","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3N","type":"4j","label":"Tracers","description":"Draws a line from your player to the other","values":{"1":"false","7":"false","4":"-69","8":"21","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3X","type":"4j","label":"Flash on Damage","description":"Flashes red when the player takes damage","values":{"1":"true","7":"true","4":"53","8":"21","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6","type":"4e","label":"Tracer Y","description":"From where line to go to enemy","values":{"3":"0","4":"0","4":"-57","8":"21","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3","type":"4e","label":"Healthbar Position","description":"","values":{"3":"0","4":"0","4":"-16","8":"21","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3a","type":"4T","label":"Color 1","description":"","values":{"4":"329.0322570800781","4":"-46","8":"21","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9","type":"4T","label":"Color 2","description":"","values":{"4":"240.0","4":"-29","8":"21","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3c","type":"4T","label":"Color 3","description":"","values":{"4":"0.0","4":"88","8":"21","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8","type":"4T","label":"Color 4","description":"","values":{"4":"0.0","4":"-26","8":"21","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.6A","name":"RealHitBox","description":"Shows Players Actual HitBox","category":"Render","id":0,"settings":[
+]}
+,
+{"class":"dev.krypton.6a","name":"Music HUD","description":"Shows current track on screen","category":"Render","id":0,"settings":[
+{"field":"9k","type":"4T","label":"Accent Color","description":"MusicHUD icons, controls and progress color","values":{"4":"141.15383911132812","4":"14","8":"34","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9H","type":"4T","label":"Lyric Color","description":"Color of the current lyric line","values":{"4":"240.0","4":"41","8":"34","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9y","type":"4e","label":"Platform","description":"","values":{"3":"0","4":"0","4":"106","8":"34","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9N","type":"4j","label":"Dynamic Island","description":"Smaller dark pill with circular cover art, track progress and animated playback bars. Size still adjusts its scale.","values":{"1":"false","7":"false","4":"-118","8":"34","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9I","type":"4X","label":"Size","description":"","values":{"4":"0.5","5":"2.0","6":"0.05","8":"0.85","2":"0.85","4":"101","8":"34","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9f","type":"4j","label":"Controls","description":"Show clickable prev/play-pause/next buttons instead of the waveform (clickable only when the cursor is free).","values":{"1":"false","7":"false","4":"-83","8":"34","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9","type":"4e","label":"Progress Style","description":"","values":{"3":"0","4":"0","4":"-21","8":"34","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"99","type":"4j","label":"Lyrics","description":"Show complete synced lines with a short line transition and music interludes. Follows global Animations. Sends the track title and artist to LRCLIB when enabled.","values":{"1":"false","7":"false","4":"76","8":"34","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9i","type":"4d","label":"Position","description":"","values":{"7":"-1","2":"-1","5":"-1","3":"-1","1":"0","9":"0","4":"0","4":"-32","8":"34","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.6T","name":"Storage ESP","description":"Renders storage blocks through walls","category":"Render","id":0,"settings":[
+{"field":"9","type":"4X","label":"Alpha","description":"","values":{"4":"1.0","5":"255.0","6":"1.0","8":"125.0","2":"125.0","4":"-44","8":"103","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6","type":"4j","label":"Tracers","description":"Draws a line from your player to the storage block","values":{"1":"false","7":"false","4":"88","8":"103","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4X","label":"Render Distance","description":"Chunk radius around the player that gets walked for storage blocks","values":{"4":"1.0","5":"32.0","6":"1.0","8":"8.0","2":"8.0","4":"-125","8":"103","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1","type":"4t","label":"Keybind","description":"","values":{"4":"-89","8":"103","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.6d","name":"SwingSpeed","description":"Modifies your swing animation speed (visual only)","category":"Render","id":0,"settings":[
+{"field":"1","type":"4X","label":"Speed","description":"Swing animation speed","values":{"4":"1.0","5":"20.0","6":"1.0","8":"15.0","2":"15.0","4":"-119","8":"86","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.6h","name":"Target HUD","description":"Target health and equipment. Hides automatically 10 seconds after the last attack.","category":"Render","id":0,"settings":[
+{"field":"5","type":"4T","label":"Health Color","description":"","values":{"4":"146.6666717529297","4":"41","8":"-2","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8v","type":"4T","label":"Name Color","description":"","values":{"4":"0.0","4":"-118","8":"-2","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8J","type":"4j","label":"Details","description":"Show target distance and ping","values":{"1":"true","7":"true","4":"-21","8":"-2","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8M","type":"4j","label":"Armor","description":"Show armor and held items","values":{"1":"true","7":"true","4":"76","8":"-2","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8D","type":"4j","label":"Effects","description":"Show active potion effects","values":{"1":"true","7":"true","4":"-83","8":"-2","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8m","type":"4d","label":"Position","description":"","values":{"7":"-1","2":"-1","5":"-1","3":"-1","1":"0","9":"0","4":"0","4":"62","8":"-2","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"8d","type":"4O","label":"","description":"","values":{"8":"null","7":"-1.0","3":"-1","9":"0.0"}},
+{"field":"8","type":"4O","label":"","description":"","values":{"8":"null","7":"-1.0","3":"-1","9":"0.0"}},
+{"field":"3","type":"4O","label":"","description":"","values":{"8":"null","7":"-1.0","3":"-1","9":"0.0"}}]}
+,
+{"class":"dev.krypton.5K","name":"Krypton+","description":"Settings for the client","category":"Client","id":39858171160094,"settings":[
+{"field":"0","type":"4j","label":"Prevent Close","description":"For servers with freeze plugins that don't let you open the GUI","values":{"1":"true","7":"true","4":"63","8":"-16","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.52","name":"Chat Macro","description":"Bind chat messages and commands to keys","category":"Client","id":0,"settings":[
+{"field":"2","type":"4A","label":"Macros","description":"Click to manage chat macros","values":{"4":"92","8":"106","1":"false","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4j","label":"Work in GUIs","description":"Allow macros to trigger while a GUI screen is open","values":{"1":"false","7":"false","4":"114","8":"106","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.54","name":"Discord Presence","description":"Displays Krypton as your presence on Discord.","category":"Client","id":0,"settings":[
+{"field":"8","type":"4j","label":"Show Server","description":"Shows current server in presence","values":{"1":"true","7":"true","4":"-14","8":"0","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5p","name":"","description":"","category":"Client","id":0,"settings":[
+{"field":"9","type":"4D","label":"Friends","description":"","values":{"5":"0","4":"-71","8":"45","1":"false","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"1","type":"4j","label":"Anti Attack","description":"Doesn't let you hit friends","values":{"1":"true","7":"true","4":"-79","8":"45","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"5","type":"4j","label":"Anti Trigger Bot","description":"Disables aim assist for friends","values":{"1":"true","7":"true","4":"77","8":"45","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"3","type":"4j","label":"Green HitBox","description":"","values":{"1":"true","7":"true","4":"0","8":"45","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5g","name":"Proxy","description":"Routes your Minecraft connection through a SOCKS proxy server.","category":"Client","id":0,"settings":[
+{"field":"8","type":"49","label":"Host","description":"The hostname or IP address of the proxy server.","values":{"5":"","6":"","4":"111","8":"14","1":"false","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"9","type":"49","label":"Port","description":"The port of the proxy server (1-65535).","values":{"5":"1080","6":"1080","4":"-76","8":"14","1":"false","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"6","type":"4e","label":"Type","description":"The SOCKS protocol version to use.","values":{"3":"1","4":"1","4":"46","8":"14","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"49","label":"Username","description":"Username for proxy authentication (optional).","values":{"5":"","6":"","4":"-111","8":"14","1":"false","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"0","type":"49","label":"Password","description":"Password for proxy authentication (SOCKS5 only, optional).","values":{"5":"","6":"","4":"-49","8":"14","1":"false","0V":"null","5":"","6":"","3":"null","9":""}}]}
+,
+{"class":"dev.krypton.5n","name":"Radio","description":"Plays fire music straight from German radio stations","category":"Client","id":0,"settings":[
+{"field":"6","type":"4X","label":"Volume","description":"","values":{"4":"0.0","5":"100.0","6":"1.0","8":"50.0","2":"50.0","4":"20","8":"-6","1":"true","0V":"null","5":"","6":"","3":"null","9":""}},
+{"field":"4","type":"4e","label":"Chanel","description":"","values":{"3":"0","4":"0","4":"-86","8":"-6","1":"true","0V":"null","5":"","6":"","3":"null","9":""}}]}
+]
+}

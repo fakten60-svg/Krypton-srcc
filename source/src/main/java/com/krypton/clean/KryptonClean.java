@@ -1,0 +1,189 @@
+package com.krypton.clean;
+
+import com.krypton.clean.modules.Module;
+import com.krypton.clean.modules.combat.AimAssist;
+import com.krypton.clean.modules.combat.AnchorMacro;
+import com.krypton.clean.modules.combat.AutoCrystal;
+import com.krypton.clean.modules.combat.AutoDoubleHand;
+import com.krypton.clean.modules.combat.AutoHitCrystal;
+import com.krypton.clean.modules.combat.AutoInvTotem;
+import com.krypton.clean.modules.combat.AutoJumpReset;
+import com.krypton.clean.modules.combat.AutoPot;
+import com.krypton.clean.modules.combat.AnchorOptimizer;
+import com.krypton.clean.modules.combat.AutoTotem;
+import com.krypton.clean.modules.combat.CrystalOptimizer;
+import com.krypton.clean.modules.combat.DoubleAnchor;
+import com.krypton.clean.modules.combat.ElytraSwap;
+import com.krypton.clean.modules.combat.HitBox;
+import com.krypton.clean.modules.combat.HoverTotem;
+import com.krypton.clean.modules.combat.MaceBomber;
+import com.krypton.clean.modules.combat.MaceSwap;
+import com.krypton.clean.modules.combat.NoHitDelay;
+import com.krypton.clean.modules.combat.PotionRefill;
+import com.krypton.clean.modules.combat.ShieldBreaker;
+import com.krypton.clean.modules.combat.SpearSwap;
+import com.krypton.clean.modules.combat.StaticHitBoxes;
+import com.krypton.clean.modules.combat.TotemOffhand;
+import com.krypton.clean.modules.combat.TriggerBot;
+import com.krypton.clean.modules.misc.AutoClicker;
+import com.krypton.clean.modules.misc.AutoEat;
+import com.krypton.clean.modules.misc.AutoFirework;
+import com.krypton.clean.modules.misc.AutoLog;
+import com.krypton.clean.modules.misc.AutoLoot;
+import com.krypton.clean.modules.misc.AutoMine;
+import com.krypton.clean.modules.misc.AutoReconnect;
+import com.krypton.clean.modules.misc.AutoRespawn;
+import com.krypton.clean.modules.misc.AutoTool;
+import com.krypton.clean.modules.misc.AutoTpa;
+import com.krypton.clean.modules.misc.AutoWalk;
+import com.krypton.clean.modules.misc.CordSnapper;
+import com.krypton.clean.modules.misc.ElytraGlide;
+import com.krypton.clean.modules.misc.FakePlayer;
+import com.krypton.clean.modules.misc.FastPlace;
+import com.krypton.clean.modules.misc.Freecam;
+import com.krypton.clean.modules.misc.KeyPearl;
+import com.krypton.clean.modules.misc.KeyWindCharge;
+import com.krypton.clean.modules.misc.NameProtect;
+import com.krypton.clean.modules.misc.SkinProtect;
+import com.krypton.clean.modules.misc.Sprint;
+import com.krypton.clean.modules.misc.WeatherNotifier;
+import com.krypton.clean.modules.donut.AdminList;
+import com.krypton.clean.modules.donut.AntiTrap;
+import com.krypton.clean.modules.donut.AutoSell;
+import com.krypton.clean.modules.donut.AutoSpawnerSell;
+import com.krypton.clean.modules.donut.FakePay;
+import com.krypton.clean.modules.donut.FakeStats;
+import com.krypton.clean.modules.donut.ItemDropper;
+import com.krypton.clean.modules.donut.NetheriteFinder;
+import com.krypton.clean.modules.donut.SpawnerProtect;
+import com.krypton.clean.modules.basefinding.HoleESP;
+import com.krypton.clean.modules.basefinding.LightFinder;
+import com.krypton.clean.modules.basefinding.SusChunkFinder;
+import com.krypton.clean.modules.basefinding.SusChunkV2;
+import com.krypton.clean.modules.basefinding.SuspiciousESP;
+import com.krypton.clean.modules.basefinding.TunnelBaseFinder;
+import com.krypton.clean.modules.basefinding.SeedChunkFinder;
+import com.krypton.clean.modules.render.AspectRatio;
+import com.krypton.clean.modules.render.BlockESP;
+import com.krypton.clean.modules.render.BlockNotifier;
+import com.krypton.clean.modules.render.BlockOutline;
+import com.krypton.clean.modules.render.Crosshair;
+import com.krypton.clean.modules.render.FreeLook;
+import com.krypton.clean.modules.render.Fullbright;
+import com.krypton.clean.modules.render.HUD;
+import com.krypton.clean.modules.render.InventoryHUD;
+import com.krypton.clean.modules.render.JumpCircles;
+import com.krypton.clean.modules.render.MobESP;
+import com.krypton.clean.modules.render.NameTags;
+import com.krypton.clean.modules.render.OreSim;
+import com.krypton.clean.modules.render.PearlTrajectory;
+import com.krypton.clean.modules.render.PlayerESP;
+import com.krypton.clean.modules.render.RealHitBox;
+import com.krypton.clean.modules.render.MusicHUD;
+import com.krypton.clean.modules.render.StorageESP;
+import com.krypton.clean.modules.render.SwingSpeed;
+import com.krypton.clean.modules.render.TargetHUD;
+import com.krypton.clean.modules.client.Krypton;
+import com.krypton.clean.modules.client.ChatMacro;
+import com.krypton.clean.modules.client.DiscordPresence;
+import com.krypton.clean.modules.client.Proxy;
+import com.krypton.clean.modules.client.Radio;
+
+import java.util.List;
+
+public final class KryptonClean {
+    private KryptonClean() {
+    }
+
+    public static List<Module> modules() {
+        return List.of(
+                new AimAssist(),
+                new AnchorMacro(),
+                new AutoCrystal(),
+                new AutoDoubleHand(),
+                new AutoHitCrystal(),
+                new AutoInvTotem(),
+                new AutoJumpReset(),
+                new AutoPot(),
+                new AnchorOptimizer(),
+                new AutoTotem(),
+                new CrystalOptimizer(),
+                new DoubleAnchor(),
+                new ElytraSwap(),
+                new HitBox(),
+                new HoverTotem(),
+                new MaceBomber(),
+                new MaceSwap(),
+                new NoHitDelay(),
+                new PotionRefill(),
+                new ShieldBreaker(),
+                new SpearSwap(),
+                new StaticHitBoxes(),
+                new TotemOffhand(),
+                new TriggerBot(),
+                new AutoClicker(),
+                new AutoEat(),
+                new AutoFirework(),
+                new AutoLog(),
+                new AutoLoot(),
+                new AutoMine(),
+                new AutoReconnect(),
+                new AutoRespawn(),
+                new AutoTool(),
+                new AutoTpa(),
+                new AutoWalk(),
+                new CordSnapper(),
+                new ElytraGlide(),
+                new FakePlayer(),
+                new FastPlace(),
+                new Freecam(),
+                new KeyPearl(),
+                new KeyWindCharge(),
+                new NameProtect(),
+                new SkinProtect(),
+                new Sprint(),
+                new WeatherNotifier(),
+                new AdminList(),
+                new AntiTrap(),
+                new AutoSell(),
+                new AutoSpawnerSell(),
+                new FakePay(),
+                new FakeStats(),
+                new ItemDropper(),
+                new NetheriteFinder(),
+                new SpawnerProtect(),
+                new HoleESP(),
+                new LightFinder(),
+                new SusChunkFinder(),
+                new SusChunkV2(),
+                new SuspiciousESP(),
+                new TunnelBaseFinder(),
+                new SeedChunkFinder(),
+                new AspectRatio(),
+                new BlockESP(),
+                new BlockNotifier(),
+                new BlockOutline(),
+                new Crosshair(),
+                new FreeLook(),
+                new Fullbright(),
+                new HUD(),
+                new InventoryHUD(),
+                new JumpCircles(),
+                new MobESP(),
+                new NameTags(),
+                new OreSim(),
+                new PearlTrajectory(),
+                new PlayerESP(),
+                new RealHitBox(),
+                new MusicHUD(),
+                new StorageESP(),
+                new SwingSpeed(),
+                new TargetHUD(),
+                new Krypton(),
+                new ChatMacro(),
+                new DiscordPresence(),
+                new Proxy(),
+                new Radio()
+        );
+    }
+}

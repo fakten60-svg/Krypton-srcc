@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "krypton",
+  "version": "1.0.0",
+  "name": "Krypton - Cracked by Xennt Squad",
+  "environment": "client",
+  "entrypoints": {
+    "preLaunch": [
+      "dev.krypton.Il"
+    ],
+    "client": [
+      "dev.krypton.Il"
+    ]
+  },
+  "mixins": [
+    "client.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": ">=0.141.6"
+  },
+  "jars": [
+    {
+      "file": "META-INF/jars/fabric-api-bundled.jar"
+    }
+  ]
+}

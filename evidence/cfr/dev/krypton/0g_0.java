@@ -1,0 +1,23 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.class_6799
+ *  org.spongepowered.asm.mixin.Mixin
+ *  org.spongepowered.asm.mixin.gen.Accessor
+ */
+package dev.krypton;
+
+import net.minecraft.class_6799;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.gen.Accessor;
+
+/*
+ * Renamed from dev.krypton.0g
+ */
+@Mixin(value={class_6799.class})
+public interface 0g_0 {
+    @Accessor(value="field_35753")
+    public int getChance();
+}
+

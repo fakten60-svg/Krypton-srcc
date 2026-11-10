@@ -1,0 +1,256 @@
+{
+  "classes": 607,
+  "methods": 12063,
+  "native_methods": 1400,
+  "classes_with_native": 220,
+  "class_major_versions": {
+    "65": 521,
+    "50": 86
+  },
+  "packages": {
+    "<default>": 607
+  },
+  "source_file_classes": 94,
+  "top_native_classes": [
+    {
+      "class": "dev/krypton/3H",
+      "native_methods": 110,
+      "total_methods": 112,
+      "native_names": "method_25426;method_25432;method_25419;6;6q;1;2u;4B;8x;16;1Y;0m;31;1C;1S;11;1y;1c;1o;1K;6s;9;2;5;1A;7;6;1;0;3;3;7;1G;1x;6W;6G;0p;2T;14;7u;20;45;2y;1;1x;0b;1b;1n;28;7;3;6B;6C;8;4;9;1;6;5;2;30;0;7;4;5;0;07;1W;18;8;5;1u;1y;1_;1v;1M;1H;16;1o;3;6;15;7x;1;1t;1e;1h;1F;3;a;b;b;b;b;d;d;d;i;c;j;e;f;k;e;f;l;c;c;f;1aae2899e20c9d8"
+    },
+    {
+      "class": "dev/krypton/3o",
+      "native_methods": 72,
+      "total_methods": 74,
+      "native_names": "1;5;method_25419;6;6q;1;2u;6u;8x;6;7B;1;4;8t;8;3H;3x;9;9;1X;4;1;6h;0;6Q;1;6g;6L;7;2;7;3;7;4;5;0;07;6;0;5;6;7;6N;8;4;3;1;4;a;b;b;b;b;d;d;d;f;f;f;i;c;j;e;f;k;e;f;l;c;c;i;1aae288dd737359"
+    },
+    {
+      "class": "dev/krypton/2E",
+      "native_methods": 66,
+      "total_methods": 68,
+      "native_names": "2;9;1;3;8;3r;2;9;1;3;4;5;0;4;0;6;7;7;4;9;2;3P;3;6;1;7;7;3;2;1;2;7;8;5;0;4;9;3B;0;1;4;4;a;a;a;a;a;b;b;b;c;c;c;a;a;b;a;b;c;a;b;d;a;a;d;1aae289cd4dacdb"
+    },
+    {
+      "class": "dev/krypton/5u",
+      "native_methods": 58,
+      "total_methods": 60,
+      "native_names": "9;5;5;8;5;3;1;3;4;1;8;0;7;0;8;7;5;0;2;7e;1;7;3G;2;5;4;3;4;2;6;1;1l;2_;3;4;3;2;9;b;b;b;b;d;d;d;a;a;b;a;b;c;a;b;d;a;a;f;1aae28bdb7ec36b"
+    },
+    {
+      "class": "dev/krypton/4N",
+      "native_methods": 53,
+      "total_methods": 55,
+      "native_names": "7t;7o;0;7;3N;9;2F;4t;4;0m;2;6;3;0U;9D;7p;8;6;7;7P;0;4;2;92;8i;8L;1;5;3;8;9;8;a;a;a;a;a;b;b;b;a;a;b;a;b;c;a;b;d;a;a;c;1aae28b0c9df55e"
+    },
+    {
+      "class": "dev/krypton/56",
+      "native_methods": 49,
+      "total_methods": 51,
+      "native_names": "6;5;7;method_56131;method_25420;method_25394;0Y;4;5;9;04;3;8;method_25404;method_25400;method_25402;7;0;method_25403;method_25401;method_25421;method_25419;1;method_25406;0;a;a;a;a;a;b;b;b;c;c;c;e;b;f;c;d;g;c;d;h;b;b;d;1aae288b7073d0a"
+    },
+    {
+      "class": "46",
+      "native_methods": 42,
+      "total_methods": 44,
+      "native_names": "1;6;4;7;4;1;1;9;5;1;9;8;5;2;4;0;4;2;2;0;0;a;a;a;a;a;b;b;b;a;a;b;a;b;c;a;b;d;a;a;c;1c695a54b0"
+    },
+    {
+      "class": "dev/krypton/1Q",
+      "native_methods": 39,
+      "total_methods": 42,
+      "native_names": "0;3;7;5;9;4;6;8;1;4;4;6;8;2;7;4;1;2;8;6;3;5;a;a;a;a;a;a;b;a;b;c;a;b;d;a;a;b;1aae28fe96e449f"
+    },
+    {
+      "class": "dev/krypton/9a",
+      "native_methods": 38,
+      "total_methods": 40,
+      "native_names": "0;5;3;6;8;8;2;4;7;0;5;8;3;9;1;2;6;4;a;a;a;a;b;b;b;a;a;b;a;b;c;a;b;d;a;a;c;1aae28a6a9f9043"
+    },
+    {
+      "class": "dev/krypton/2e",
+      "native_methods": 36,
+      "total_methods": 38,
+      "native_names": "9;7;3;9;3;1;5;1;1;4;2;7;a;a;a;a;a;b;b;b;c;c;c;a;a;b;a;b;c;a;b;d;a;a;d;1aae2895901d037"
+    },
+    {
+      "class": "9e",
+      "native_methods": 34,
+      "total_methods": 36,
+      "native_names": "6O;8;0;3;4;5;1;2;7y;7;4A;6;9;8;2;3;a;a;a;a;a;a;a;b;a;b;c;a;b;d;a;a;b;1fdb3a39a1"
+    },
+    {
+      "class": "dev/krypton/18",
+      "native_methods": 28,
+      "total_methods": 30,
+      "native_names": "2;1;4;1;a;a;a;a;a;b;b;b;c;c;c;a;a;b;a;b;c;a;b;d;a;a;d;1aae28eb468992d"
+    },
+    {
+      "class": "dev/krypton/4H",
+      "native_methods": 27,
+      "total_methods": 29,
+      "native_names": "6;7;8;9;1;0;5;3;5;2;a;a;a;a;a;a;b;a;b;c;a;b;d;a;a;b;1aae28b36ab8a0a"
+    },
+    {
+      "class": "dev/krypton/2W",
+      "native_methods": 27,
+      "total_methods": 29,
+      "native_names": "1;9;9;0;4;9;0;2;9;8;5;2;0;a;a;a;b;a;b;c;a;b;d;a;a;a;1aae289d40af602"
+    },
+    {
+      "class": "17",
+      "native_methods": 26,
+      "total_methods": 28,
+      "native_names": "8;7;4;5;9;3;6;7;a;a;a;a;a;a;a;b;a;b;c;a;b;d;a;a;b;1ad7bbd363"
+    },
+    {
+      "class": "8",
+      "native_methods": 25,
+      "total_methods": 27,
+      "native_names": "8;0;4;0;8;a;a;a;a;b;b;b;a;a;b;a;b;c;a;b;d;a;a;c;f47a2092"
+    },
+    {
+      "class": "dev/krypton/9w",
+      "native_methods": 25,
+      "total_methods": 27,
+      "native_names": "7;a;a;a;a;a;b;b;b;c;c;c;a;a;b;a;b;c;a;b;d;a;a;d;1aae29a94627c6c"
+    },
+    {
+      "class": "dev/krypton/6I",
+      "native_methods": 22,
+      "total_methods": 24,
+      "native_names": "toString;hashCode;equals;9;8;4;1;7;0;a;a;b;a;b;c;a;b;d;a;a;a;1aae28a1cbe1aab"
+    },
+    {
+      "class": "dev/krypton/0i",
+      "native_methods": 22,
+      "total_methods": 24,
+      "native_names": "6;a;a;a;a;a;b;b;b;a;a;b;a;b;c;a;b;d;a;a;c;1aae28e46c6a565"
+    },
+    {
+      "class": "dev/krypton/9h",
+      "native_methods": 21,
+      "total_methods": 23,
+      "native_names": "values;valueOf;toString;2;4;2;3;a;a;a;b;a;b;c;a;b;d;a;a;a;1aae29ad6e5831c"
+    },
+    {
+      "class": "7y",
+      "native_methods": 21,
+      "total_methods": 23,
+      "native_names": "checkServerTrusted;checkClientTrusted;getAcceptedIssuers;a;a;a;a;a;a;a;b;a;b;c;a;b;d;a;a;b;1f23d6e11f"
+    },
+    {
+      "class": "dev/krypton/7h",
+      "native_methods": 20,
+      "total_methods": 22,
+      "native_names": "values;valueOf;3;a;a;a;a;a;a;b;a;b;c;a;b;d;a;a;b;1aae2b53c640884"
+    },
+    {
+      "class": "dev/krypton/1q",
+      "native_methods": 20,
+      "total_methods": 22,
+      "native_names": "toString;hashCode;equals;3;2;2;7;a;a;b;a;b;c;a;b;d;a;a;a;1aae289840cff9b"
+    },
+    {
+      "class": "6J",
+      "native_methods": 13,
+      "total_methods": 14,
+      "native_names": "a;a;b;a;b;c;a;b;d;a;a;a;1dcf5ef19f"
+    },
+    {
+      "class": "dev/krypton/5v",
+      "native_methods": 9,
+      "total_methods": 32,
+      "native_names": "0;4;3;a;c;e;f;c;d"
+    },
+    {
+      "class": "6Y",
+      "native_methods": 9,
+      "total_methods": 11,
+      "native_names": "0;8;8;5;a;a;a;a;1e10a183ee"
+    },
+    {
+      "class": "dev/krypton/5k",
+      "native_methods": 8,
+      "total_methods": 41,
+      "native_names": "0;4;3;9;f;d;c;d"
+    },
+    {
+      "class": "dev/krypton/5n",
+      "native_methods": 7,
+      "total_methods": 31,
+      "native_names": "0;4;3;8H;a;a;c"
+    },
+    {
+      "class": "dev/krypton/5_",
+      "native_methods": 7,
+      "total_methods": 61,
+      "native_names": "0;4;3;c;c;d;b"
+    },
+    {
+      "class": "dev/krypton/5U",
+      "native_methods": 7,
+      "total_methods": 27,
+      "native_names": "0;4;3;c;e;f;c"
+    },
+    {
+      "class": "dev/krypton/5g",
+      "native_methods": 6,
+      "total_methods": 26,
+      "native_names": "0;4;a;a;e;d"
+    },
+    {
+      "class": "dev/krypton/6W",
+      "native_methods": 6,
+      "total_methods": 30,
+      "native_names": "0;4;3;c;d;c"
+    },
+    {
+      "class": "dev/krypton/5N",
+      "native_methods": 6,
+      "total_methods": 36,
+      "native_names": "0;3;a;e;d;d"
+    },
+    {
+      "class": "dev/krypton/5F",
+      "native_methods": 6,
+      "total_methods": 50,
+      "native_names": "0;4;3;e;c;b"
+    },
+    {
+      "class": "dev/krypton/Constants",
+      "native_methods": 5,
+      "total_methods": 7,
+      "native_names": "ci;cl;cf;cd;cs"
+    },
+    {
+      "class": "dev/krypton/5l",
+      "native_methods": 5,
+      "total_methods": 31,
+      "native_names": "0;4;a;f;d"
+    },
+    {
+      "class": "dev/krypton/5y",
+      "native_methods": 5,
+      "total_methods": 36,
+      "native_names": "0;4;3;f;c"
+    },
+    {
+      "class": "dev/krypton/6S",
+      "native_methods": 5,
+      "total_methods": 26,
+      "native_names": "0;4;3;e;d"
+    },
+    {
+      "class": "dev/krypton/6s",
+      "native_methods": 5,
+      "total_methods": 26,
+      "native_names": "0;4;a;a;b"
+    },
+    {
+      "class": "dev/krypton/6u",
+      "native_methods": 5,
+      "total_methods": 23,
+      "native_names": "0;4;e;f;c"
+    }
+  ]
+}
